@@ -1,0 +1,138 @@
+DesignationID,DesignationTitle,DepartmentID,JobLevel,LevelName,BandMinCTC,BandMidCTC,BandMaxCTC,TargetVariablePct,NoticePeriodDays,IsPeopleManager
+DES001,Executive Assistant to CEO,D00,L3,Senior Professional,1100000,1500000,1900000,8.0,60,No
+DES002,Chief of Staff,D00,L6,Senior Manager,4200000,5350000,6500000,15.0,90,Yes
+DES003,Chief Executive Officer,D00,L8,CXO / Executive,15000000,19500000,24000000,25.0,90,Yes
+DES004,Associate Software Engineer,D01,L1,Entry,360000,480000,600000,0.0,60,No
+DES005,Software Engineer,D01,L2,Professional,600000,850000,1100000,5.0,60,No
+DES006,Software Engineer - Frontend,D01,L2,Professional,600000,850000,1100000,5.0,60,No
+DES007,Software Engineer - Mobile,D01,L2,Professional,600000,850000,1100000,5.0,60,No
+DES008,Senior Software Engineer,D01,L3,Senior Professional,1100000,1500000,1900000,8.0,60,No
+DES009,Senior Software Engineer - Frontend,D01,L3,Senior Professional,1100000,1500000,1900000,8.0,60,No
+DES010,Senior Software Engineer - Mobile,D01,L3,Senior Professional,1100000,1500000,1900000,8.0,60,No
+DES011,Lead Software Engineer,D01,L4,Lead / Specialist,1800000,2400000,3000000,10.0,90,No
+DES012,Technical Lead - Frontend,D01,L4,Lead / Specialist,1800000,2400000,3000000,10.0,90,No
+DES013,Engineering Manager,D01,L5,Manager,2800000,3650000,4500000,12.0,90,Yes
+DES014,Solution Architect,D01,L5,Manager,2800000,3650000,4500000,12.0,90,Yes
+DES015,Senior Engineering Manager,D01,L6,Senior Manager,4200000,5350000,6500000,15.0,90,Yes
+DES016,Principal Architect,D01,L6,Senior Manager,4200000,5350000,6500000,15.0,90,Yes
+DES017,Director - Engineering,D01,L7,Director,6000000,7750000,9500000,20.0,90,Yes
+DES018,Chief Technology Officer,D01,L8,CXO / Executive,9000000,12500000,16000000,25.0,90,Yes
+DES019,Associate QA Engineer,D02,L1,Entry,306000,408000,510000,0.0,60,No
+DES020,QA Engineer,D02,L2,Professional,510000,722000,935000,5.0,60,No
+DES021,Automation Test Engineer,D02,L2,Professional,510000,722000,935000,5.0,60,No
+DES022,Senior QA Engineer,D02,L3,Senior Professional,935000,1275000,1615000,8.0,60,No
+DES023,Senior SDET,D02,L3,Senior Professional,935000,1275000,1615000,8.0,60,No
+DES024,QA Lead,D02,L4,Lead / Specialist,1530000,2040000,2550000,10.0,90,Yes
+DES025,QA Manager,D02,L5,Manager,2380000,3102000,3825000,12.0,90,Yes
+DES026,Senior QA Manager,D02,L6,Senior Manager,3570000,4548000,5525000,15.0,90,Yes
+DES027,Director - Quality Engineering,D02,L7,Director,5100000,6588000,8075000,20.0,90,Yes
+DES028,Associate Data Analyst,D03,L1,Entry,378000,504000,630000,0.0,60,No
+DES029,Data Analyst,D03,L2,Professional,630000,892000,1155000,5.0,60,No
+DES030,Data Engineer,D03,L2,Professional,630000,892000,1155000,5.0,60,No
+DES031,BI Developer,D03,L2,Professional,630000,892000,1155000,5.0,60,No
+DES032,Senior Data Analyst,D03,L3,Senior Professional,1155000,1575000,1995000,8.0,60,No
+DES033,Senior Data Engineer,D03,L3,Senior Professional,1155000,1575000,1995000,8.0,60,No
+DES034,Data Scientist,D03,L3,Senior Professional,1155000,1575000,1995000,8.0,60,No
+DES035,Lead Data Engineer,D03,L4,Lead / Specialist,1890000,2520000,3150000,10.0,90,No
+DES036,Senior Data Scientist,D03,L4,Lead / Specialist,1890000,2520000,3150000,10.0,90,No
+DES037,Analytics Manager,D03,L5,Manager,2940000,3832000,4725000,12.0,90,Yes
+DES038,Data Science Manager,D03,L5,Manager,2940000,3832000,4725000,12.0,90,Yes
+DES039,Senior Manager - Data & Analytics,D03,L6,Senior Manager,4410000,5618000,6825000,15.0,90,Yes
+DES040,Director - Data & AI,D03,L7,Director,6300000,8138000,9975000,20.0,90,Yes
+DES041,Product Analyst,D04,L1,Entry,396000,528000,660000,0.0,60,No
+DES042,Associate Product Manager,D04,L2,Professional,660000,935000,1210000,5.0,60,No
+DES043,Business Analyst,D04,L2,Professional,660000,935000,1210000,5.0,60,No
+DES044,UI/UX Designer,D04,L2,Professional,660000,935000,1210000,5.0,60,No
+DES045,Product Manager,D04,L3,Senior Professional,1210000,1650000,2090000,8.0,60,No
+DES046,Senior Business Analyst,D04,L3,Senior Professional,1210000,1650000,2090000,8.0,60,No
+DES047,Senior UI/UX Designer,D04,L3,Senior Professional,1210000,1650000,2090000,8.0,60,No
+DES048,Senior Product Manager,D04,L4,Lead / Specialist,1980000,2640000,3300000,10.0,90,No
+DES049,Lead Product Designer,D04,L4,Lead / Specialist,1980000,2640000,3300000,10.0,90,No
+DES050,Group Product Manager,D04,L5,Manager,3080000,4015000,4950000,12.0,90,Yes
+DES051,Principal Product Manager,D04,L6,Senior Manager,4620000,5885000,7150000,15.0,90,Yes
+DES052,Director - Product Management,D04,L7,Director,6600000,8525000,10450000,20.0,90,Yes
+DES053,IT Support Associate,D05,L1,Entry,324000,432000,540000,0.0,60,No
+DES054,System Administrator,D05,L2,Professional,540000,765000,990000,5.0,60,No
+DES055,Cloud Engineer,D05,L2,Professional,540000,765000,990000,5.0,60,No
+DES056,DevOps Engineer,D05,L2,Professional,540000,765000,990000,5.0,60,No
+DES057,Network Engineer,D05,L2,Professional,540000,765000,990000,5.0,60,No
+DES058,Senior DevOps Engineer,D05,L3,Senior Professional,990000,1350000,1710000,8.0,60,No
+DES059,Senior Cloud Engineer,D05,L3,Senior Professional,990000,1350000,1710000,8.0,60,No
+DES060,Information Security Analyst,D05,L3,Senior Professional,990000,1350000,1710000,8.0,60,No
+DES061,DevOps Lead,D05,L4,Lead / Specialist,1620000,2160000,2700000,10.0,90,Yes
+DES062,Cloud Infrastructure Lead,D05,L4,Lead / Specialist,1620000,2160000,2700000,10.0,90,No
+DES063,IT Infrastructure Manager,D05,L5,Manager,2520000,3285000,4050000,12.0,90,Yes
+DES064,Senior Manager - Cloud Operations,D05,L6,Senior Manager,3780000,4815000,5850000,15.0,90,Yes
+DES065,Director - IT & Cloud Operations,D05,L7,Director,5400000,6975000,8550000,20.0,90,Yes
+DES066,Customer Support Executive,D06,L1,Entry,216000,288000,360000,0.0,60,No
+DES067,Senior Customer Support Executive,D06,L2,Professional,360000,510000,660000,5.0,60,No
+DES068,Technical Support Engineer,D06,L2,Professional,360000,510000,660000,5.0,60,No
+DES069,Customer Success Manager,D06,L3,Senior Professional,660000,900000,1140000,8.0,60,No
+DES070,Senior Technical Support Engineer,D06,L3,Senior Professional,660000,900000,1140000,8.0,60,No
+DES071,Team Lead - Customer Support,D06,L4,Lead / Specialist,1080000,1440000,1800000,10.0,90,Yes
+DES072,Senior Customer Success Manager,D06,L4,Lead / Specialist,1080000,1440000,1800000,10.0,90,No
+DES073,Manager - Customer Support,D06,L5,Manager,1680000,2190000,2700000,12.0,90,Yes
+DES074,Senior Manager - Customer Success,D06,L6,Senior Manager,2520000,3210000,3900000,15.0,90,Yes
+DES075,Director - Customer Success,D06,L7,Director,3600000,4650000,5700000,20.0,90,Yes
+DES076,Business Development Associate,D07,L1,Entry,288000,384000,480000,10.0,60,No
+DES077,Inside Sales Executive,D07,L1,Entry,288000,384000,480000,10.0,60,No
+DES078,Business Development Executive,D07,L2,Professional,480000,680000,880000,15.0,60,No
+DES079,Inside Sales Specialist,D07,L2,Professional,480000,680000,880000,15.0,60,No
+DES080,Account Manager,D07,L3,Senior Professional,880000,1200000,1520000,18.0,60,No
+DES081,Senior Business Development Executive,D07,L3,Senior Professional,880000,1200000,1520000,18.0,60,No
+DES082,Key Account Manager,D07,L4,Lead / Specialist,1440000,1920000,2400000,20.0,90,No
+DES083,Pre-Sales Consultant,D07,L4,Lead / Specialist,1440000,1920000,2400000,20.0,90,No
+DES084,Regional Sales Manager,D07,L5,Manager,2240000,2920000,3600000,22.0,90,Yes
+DES085,Zonal Sales Head,D07,L6,Senior Manager,3360000,4280000,5200000,25.0,90,Yes
+DES086,Director - Sales,D07,L7,Director,4800000,6200000,7600000,20.0,90,Yes
+DES087,Chief Revenue Officer,D07,L8,CXO / Executive,7200000,10000000,12800000,25.0,90,Yes
+DES088,Marketing Associate,D08,L1,Entry,288000,384000,480000,0.0,60,No
+DES089,Digital Marketing Executive,D08,L2,Professional,480000,680000,880000,5.0,60,No
+DES090,Content Writer,D08,L2,Professional,480000,680000,880000,5.0,60,No
+DES091,SEO Specialist,D08,L2,Professional,480000,680000,880000,5.0,60,No
+DES092,Senior Digital Marketing Specialist,D08,L3,Senior Professional,880000,1200000,1520000,8.0,60,No
+DES093,Product Marketing Specialist,D08,L3,Senior Professional,880000,1200000,1520000,8.0,60,No
+DES094,Marketing Lead - Demand Generation,D08,L4,Lead / Specialist,1440000,1920000,2400000,10.0,90,No
+DES095,Marketing Manager,D08,L5,Manager,2240000,2920000,3600000,12.0,90,Yes
+DES096,Senior Marketing Manager,D08,L6,Senior Manager,3360000,4280000,5200000,15.0,90,Yes
+DES097,Head of Marketing,D08,L7,Director,4800000,6200000,7600000,20.0,90,Yes
+DES098,HR Associate,D09,L1,Entry,270000,360000,450000,0.0,60,No
+DES099,HR Operations Associate,D09,L1,Entry,270000,360000,450000,0.0,60,No
+DES100,HR Executive,D09,L2,Professional,450000,638000,825000,5.0,60,No
+DES101,Talent Acquisition Specialist,D09,L2,Professional,450000,638000,825000,5.0,60,No
+DES102,Payroll Executive,D09,L2,Professional,450000,638000,825000,5.0,60,No
+DES103,Senior HR Executive,D09,L3,Senior Professional,825000,1125000,1425000,8.0,60,No
+DES104,Senior Talent Acquisition Specialist,D09,L3,Senior Professional,825000,1125000,1425000,8.0,60,No
+DES105,HR Business Partner,D09,L3,Senior Professional,825000,1125000,1425000,8.0,60,No
+DES106,Lead - Talent Acquisition,D09,L4,Lead / Specialist,1350000,1800000,2250000,10.0,90,No
+DES107,Senior HR Business Partner,D09,L4,Lead / Specialist,1350000,1800000,2250000,10.0,90,No
+DES108,HR Manager,D09,L5,Manager,2100000,2738000,3375000,12.0,90,Yes
+DES109,Manager - Learning & Development,D09,L5,Manager,2100000,2738000,3375000,12.0,90,Yes
+DES110,Senior Manager - HR,D09,L6,Senior Manager,3150000,4012000,4875000,15.0,90,Yes
+DES111,Director - Human Resources,D09,L7,Director,4500000,5812000,7125000,20.0,90,Yes
+DES112,Chief Human Resources Officer,D09,L8,CXO / Executive,6750000,9375000,12000000,25.0,90,Yes
+DES113,Accounts Associate,D10,L1,Entry,288000,384000,480000,0.0,60,No
+DES114,Accounts Executive,D10,L2,Professional,480000,680000,880000,5.0,60,No
+DES115,Financial Analyst,D10,L2,Professional,480000,680000,880000,5.0,60,No
+DES116,Senior Accountant,D10,L3,Senior Professional,880000,1200000,1520000,8.0,60,No
+DES117,Senior Financial Analyst,D10,L3,Senior Professional,880000,1200000,1520000,8.0,60,No
+DES118,Lead - FP&A,D10,L4,Lead / Specialist,1440000,1920000,2400000,10.0,90,No
+DES119,Lead - Taxation,D10,L4,Lead / Specialist,1440000,1920000,2400000,10.0,90,No
+DES120,Finance Manager,D10,L5,Manager,2240000,2920000,3600000,12.0,90,Yes
+DES121,Senior Finance Manager,D10,L6,Senior Manager,3360000,4280000,5200000,15.0,90,Yes
+DES122,Financial Controller,D10,L7,Director,4800000,6200000,7600000,20.0,90,Yes
+DES123,Chief Financial Officer,D10,L8,CXO / Executive,7200000,10000000,12800000,25.0,90,Yes
+DES124,Admin Executive,D11,L1,Entry,198000,264000,330000,0.0,60,No
+DES125,Front Office Executive,D11,L1,Entry,198000,264000,330000,0.0,60,No
+DES126,Senior Admin Executive,D11,L2,Professional,330000,468000,605000,5.0,60,No
+DES127,Facilities Coordinator,D11,L2,Professional,330000,468000,605000,5.0,60,No
+DES128,Facilities Supervisor,D11,L3,Senior Professional,605000,825000,1045000,8.0,60,No
+DES129,Admin Lead,D11,L4,Lead / Specialist,990000,1320000,1650000,10.0,90,Yes
+DES130,Manager - Administration & Facilities,D11,L5,Manager,1540000,2008000,2475000,12.0,90,Yes
+DES131,Legal Associate,D12,L2,Professional,540000,765000,990000,5.0,60,No
+DES132,Compliance Executive,D12,L2,Professional,540000,765000,990000,5.0,60,No
+DES133,Senior Legal Associate,D12,L3,Senior Professional,990000,1350000,1710000,8.0,60,No
+DES134,Compliance Analyst,D12,L3,Senior Professional,990000,1350000,1710000,8.0,60,No
+DES135,Legal Counsel,D12,L4,Lead / Specialist,1620000,2160000,2700000,10.0,90,No
+DES136,Senior Legal Counsel,D12,L5,Manager,2520000,3285000,4050000,12.0,90,Yes
+DES137,Head - Legal & Compliance,D12,L6,Senior Manager,3780000,4815000,5850000,15.0,90,Yes

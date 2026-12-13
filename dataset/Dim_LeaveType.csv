@@ -1,0 +1,9 @@
+LeaveTypeCode,LeaveTypeName,AnnualEntitlementDays,PaidOrUnpaid,CarryForward,Encashable,PolicyNote
+CL,Casual Leave,8,Paid,No,No,"Credited Jan 1, prorated for joiners; lapses at year end"
+SL,Sick Leave,8,Paid,No,No,Medical certificate needed for > 2 consecutive days
+EL,Earned / Privilege Leave,18,Paid,Yes (max 30),Yes,Accrues 1.5 days per month worked
+ML,Maternity Leave,182,Paid,No,No,26 weeks as per Maternity Benefit Act (calendar days)
+PL,Paternity Leave,5,Paid,No,No,Within 3 months of child birth
+BL,Bereavement Leave,3,Paid,No,No,Immediate family
+CO,Compensatory Off,0,Paid,No,No,"Against weekend/holiday work, valid 60 days"
+LOP,Leave Without Pay,0,Unpaid,No,No,When paid leave balance is exhausted

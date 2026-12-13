@@ -1,0 +1,988 @@
+ExitID,EmployeeID,ResignationDate,LastWorkingDate,NoticePeriodRequiredDays,NoticePeriodServedDays,ExitType,ExitReason,ExitReasonCategory,RegrettableAttrition,LastPerformanceRating,NewEmployerType,EligibleForRehire,ExitInterviewCompleted,FnFSettlementDate,DepartmentID,DesignationID,LocationID,ExitStatus
+EX00001,ARV00895,2021-01-01,2021-03-02,60,60,Voluntary,Career Growth / Promotion,Career,No,,Direct Competitor,Yes,Yes,2021-04-12,D11,DES124,LOC01,Exited
+EX00002,ARV00387,2021-01-04,2021-02-12,60,39,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,No,2021-03-12,D04,DES045,LOC04,Exited
+EX00003,ARV00520,2021-01-04,2021-04-04,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Funded Startup,Yes,Yes,2021-05-13,D01,DES015,LOC06,Exited
+EX00004,ARV00270,2021-01-05,2021-03-06,60,60,Voluntary,Career Growth / Promotion,Career,No,,Product MNC,Yes,Yes,2021-04-02,D04,DES044,LOC04,Exited
+EX00005,ARV00704,2021-01-05,2021-02-23,60,49,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2021-04-07,D06,DES067,LOC05,Exited
+EX00006,ARV00872,2021-01-15,2021-01-30,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2021-03-03,D01,DES004,LOC02,Exited
+EX00007,ARV00830,2021-01-15,2021-04-15,90,90,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2021-05-17,D01,DES011,LOC01,Exited
+EX00008,ARV00747,2021-01-15,2021-03-16,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Not Disclosed,Yes,Yes,2021-04-16,D08,DES091,LOC01,Exited
+EX00009,ARV00705,2021-01-18,2021-03-19,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,IT Services Company,Yes,Yes,2021-04-23,D03,DES032,LOC01,Exited
+EX00010,ARV00745,2021-01-22,2021-03-23,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Funded Startup,Yes,Yes,2021-04-17,D07,DES079,LOC01,Exited
+EX00011,ARV00892,2021-01-25,2021-03-26,60,60,Voluntary,Career Growth / Promotion,Career,No,,Global Capability Center (GCC),Yes,Yes,2021-04-20,D08,DES093,LOC04,Exited
+EX00012,ARV00242,2021-01-25,2021-03-26,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2021-04-25,D01,DES008,LOC01,Exited
+EX00013,ARV00574,2021-01-27,2021-03-28,60,60,Voluntary,Career Growth / Promotion,Career,No,,Global Capability Center (GCC),Yes,Yes,2021-04-29,D01,DES005,LOC02,Exited
+EX00014,ARV00735,2021-01-27,2021-03-28,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Product MNC,Yes,Yes,2021-05-03,D06,DES067,LOC05,Exited
+EX00015,ARV00667,2021-01-29,2021-03-30,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,Direct Competitor,Yes,Yes,2021-04-24,D03,DES032,LOC03,Exited
+EX00016,ARV00262,2021-01-29,2021-03-06,60,36,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,No,2021-04-19,D04,DES045,LOC05,Exited
+EX00017,ARV00920,2021-02-01,2021-04-02,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2021-05-05,D04,DES041,LOC06,Exited
+EX00018,ARV00345,2021-02-01,2021-04-02,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,,Overseas Employer,Yes,Yes,2021-05-15,D01,DES005,LOC02,Exited
+EX00019,ARV00739,2021-02-02,2021-04-03,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,Product MNC,Yes,Yes,2021-04-28,D02,DES019,LOC01,Exited
+EX00020,ARV00592,2021-02-03,2021-04-04,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,No,2021-05-05,D01,DES005,LOC02,Exited
+EX00021,ARV00755,2021-02-08,2021-04-09,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Funded Startup,Yes,Yes,2021-05-20,D06,DES067,LOC05,Exited
+EX00022,ARV00899,2021-02-08,2021-03-19,60,39,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2021-04-19,D06,DES068,LOC05,Exited
+EX00023,ARV00572,2021-02-08,2021-04-09,60,60,Voluntary,Career Growth / Promotion,Career,No,,IT Services Company,Yes,No,2021-05-17,D01,DES007,LOC06,Exited
+EX00024,ARV00190,2021-02-09,2021-05-10,90,90,Voluntary,Career Growth / Promotion,Career,No,,Direct Competitor,Yes,No,2021-06-05,D06,DES072,LOC02,Exited
+EX00025,ARV00277,2021-02-09,2021-04-10,60,60,Voluntary,Better Compensation,Compensation,No,,Funded Startup,Yes,Yes,2021-05-10,D02,DES020,LOC01,Exited
+EX00026,ARV00523,2021-02-09,2021-03-24,60,43,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2021-04-29,D06,DES066,LOC05,Exited
+EX00027,ARV00214,2021-02-15,2021-04-16,60,60,Voluntary,Health Reasons,Personal,No,,Career Break,Yes,Yes,2021-05-17,D08,DES093,LOC01,Exited
+EX00028,ARV00411,2021-02-15,2021-03-18,60,31,Voluntary,Manager / Team Issues,Work Environment,No,,Direct Competitor,Yes,Yes,2021-04-26,D06,DES069,LOC05,Exited
+EX00029,ARV00875,2021-02-17,2021-04-18,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2021-06-02,D01,DES004,LOC02,Exited
+EX00030,ARV00101,2021-02-17,2021-03-23,60,34,Voluntary,Career Growth / Promotion,Career,No,,Direct Competitor,Yes,Yes,2021-04-19,D11,DES127,LOC03,Exited
+EX00031,ARV00754,2021-02-22,2021-04-23,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Funded Startup,Yes,Yes,2021-06-05,D06,DES069,LOC01,Exited
+EX00032,ARV00681,2021-02-22,2021-04-23,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2021-06-02,D10,DES113,LOC02,Exited
+EX00033,ARV00617,2021-02-23,2021-04-07,60,43,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2021-05-09,D01,DES010,LOC03,Exited
+EX00034,ARV00931,2021-02-24,2021-04-25,60,60,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2021-05-20,D06,DES069,LOC02,Exited
+EX00035,ARV00081,2021-02-26,2021-05-27,90,90,Voluntary,Career Growth / Promotion,Career,No,,Global Capability Center (GCC),Yes,Yes,2021-06-25,D01,DES011,LOC01,Exited
+EX00036,ARV00250,2021-03-02,2021-05-01,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,Global Capability Center (GCC),Yes,Yes,2021-06-03,D02,DES022,LOC05,Exited
+EX00037,ARV00104,2021-03-06,2021-03-06,60,0,Involuntary,Absconding,Conduct,No,,Not Applicable,No,No,2021-04-02,D01,DES009,LOC02,Exited
+EX00038,ARV00461,2021-03-12,2021-05-11,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2021-06-19,D06,DES067,LOC02,Exited
+EX00039,ARV00862,2021-03-15,2021-05-14,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2021-06-14,D04,DES043,LOC03,Exited
+EX00040,ARV00715,2021-03-15,2021-05-14,60,60,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2021-06-27,D01,DES005,LOC02,Exited
+EX00041,ARV00188,2021-03-15,2021-04-06,90,22,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2021-05-14,D01,DES013,LOC01,Exited
+EX00042,ARV00708,2021-03-15,2021-05-14,60,60,Voluntary,Better Compensation,Compensation,No,,Funded Startup,Yes,Yes,2021-06-28,D07,DES081,LOC01,Exited
+EX00043,ARV00443,2021-03-16,2021-05-15,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,No,2021-06-16,D01,DES005,LOC06,Exited
+EX00044,ARV00717,2021-03-18,2021-05-17,60,60,Voluntary,Career Growth / Promotion,Career,No,,Product MNC,Yes,Yes,2021-06-13,D06,DES069,LOC05,Exited
+EX00045,ARV00496,2021-03-22,2021-05-21,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,Yes,2021-06-24,D01,DES008,LOC03,Exited
+EX00046,ARV00368,2021-03-24,2021-05-23,60,60,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2021-07-03,D11,DES126,LOC05,Exited
+EX00047,ARV00630,2021-03-25,2021-05-24,60,60,Voluntary,Health Reasons,Personal,No,,Career Break,Yes,Yes,2021-06-22,D01,DES009,LOC04,Exited
+EX00048,ARV00105,2021-03-25,2021-04-28,60,34,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2021-06-04,D06,DES069,LOC06,Exited
+EX00049,ARV00796,2021-03-25,2021-05-24,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2021-07-01,D01,DES004,LOC01,Exited
+EX00050,ARV00198,2021-03-26,2021-04-16,60,21,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2021-05-19,D08,DES089,LOC05,Exited
+EX00051,ARV00382,2021-03-30,2021-05-29,60,60,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,No,2021-07-05,D03,DES029,LOC02,Exited
+EX00052,ARV00132,2021-03-30,2021-05-29,60,60,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2021-07-07,D01,DES010,LOC03,Exited
+EX00053,ARV00413,2021-03-30,2021-05-29,60,60,Voluntary,Career Growth / Promotion,Career,No,,Global Capability Center (GCC),Yes,Yes,2021-07-02,D02,DES021,LOC01,Exited
+EX00054,ARV00591,2021-04-05,2021-05-25,60,50,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,Yes,2021-06-23,D04,DES041,LOC03,Exited
+EX00055,ARV00674,2021-04-05,2021-06-04,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2021-07-04,D06,DES066,LOC01,Exited
+EX00056,ARV00580,2021-04-05,2021-06-04,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Product MNC,Yes,Yes,2021-07-01,D05,DES053,LOC02,Exited
+EX00057,ARV00548,2021-04-05,2021-05-20,60,45,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2021-06-30,D06,DES067,LOC05,Exited
+EX00058,ARV00339,2021-04-07,2021-05-07,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2021-06-09,D07,DES084,LOC02,Exited
+EX00059,ARV00888,2021-04-09,2021-04-09,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2021-05-11,D03,DES029,LOC01,Exited
+EX00060,ARV00063,2021-04-12,2021-06-11,60,60,Voluntary,Manager / Team Issues,Work Environment,No,2.0,Product MNC,Review Required,Yes,2021-07-21,D05,DES058,LOC03,Exited
+EX00061,ARV00460,2021-04-12,2021-06-11,60,60,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Global Capability Center (GCC),Review Required,Yes,2021-07-10,D01,DES009,LOC03,Exited
+EX00062,ARV00819,2021-04-12,2021-06-11,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-07-18,D06,DES066,LOC02,Exited
+EX00063,ARV00260,2021-04-14,2021-06-13,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2021-07-13,D01,DES010,LOC02,Exited
+EX00064,ARV00654,2021-04-15,2021-06-14,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2021-07-26,D06,DES068,LOC05,Exited
+EX00065,ARV00682,2021-04-17,2021-04-17,90,0,Involuntary,Absconding,Conduct,No,2.0,Not Applicable,No,No,2021-05-31,D02,DES024,LOC04,Exited
+EX00066,ARV00545,2021-04-19,2021-07-18,90,90,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Funded Startup,Yes,No,2021-08-23,D01,DES011,LOC06,Exited
+EX00067,ARV00869,2021-04-20,2021-05-28,60,38,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Direct Competitor,Yes,Yes,2021-07-05,D06,DES067,LOC05,Exited
+EX00068,ARV00263,2021-04-22,2021-06-21,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2021-07-20,D02,DES020,LOC02,Exited
+EX00069,ARV00562,2021-04-26,2021-06-25,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2021-07-31,D06,DES068,LOC05,Exited
+EX00070,ARV00138,2021-04-26,2021-06-16,60,51,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,No,2021-07-28,D06,DES067,LOC05,Exited
+EX00071,ARV00565,2021-04-26,2021-07-25,90,90,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2021-08-20,D01,DES011,LOC02,Exited
+EX00072,ARV00191,2021-04-26,2021-06-25,60,60,Voluntary,Manager / Team Issues,Work Environment,No,2.0,IT Services Company,Review Required,Yes,2021-07-29,D09,DES100,LOC02,Exited
+EX00073,ARV00121,2021-04-27,2021-05-28,60,31,Voluntary,Better Compensation,Compensation,No,1.0,Global Capability Center (GCC),Review Required,No,2021-06-26,D01,DES010,LOC03,Exited
+EX00074,ARV00713,2021-04-27,2021-06-18,60,52,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2021-08-01,D04,DES041,LOC01,Exited
+EX00075,ARV00980,2021-05-02,2021-05-17,90,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2021-06-17,D01,DES011,LOC01,Exited
+EX00076,ARV00663,2021-05-03,2021-05-28,60,25,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2021-07-04,D01,DES005,LOC02,Exited
+EX00077,ARV00798,2021-05-03,2021-07-02,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2021-08-15,D07,DES080,LOC01,Exited
+EX00078,ARV00184,2021-05-04,2021-07-03,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Funded Startup,Review Required,Yes,2021-08-07,D01,DES010,LOC02,Exited
+EX00079,ARV00282,2021-05-04,2021-08-02,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2021-09-05,D07,DES082,LOC04,Exited
+EX00080,ARV00445,2021-05-04,2021-05-04,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2021-06-13,D04,DES046,LOC03,Exited
+EX00081,ARV00666,2021-05-05,2021-06-24,60,50,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-08-07,D06,DES067,LOC03,Exited
+EX00082,ARV00750,2021-05-06,2021-05-06,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2021-06-20,D02,DES024,LOC02,Exited
+EX00083,ARV00737,2021-05-10,2021-07-09,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2021-08-05,D07,DES079,LOC04,Exited
+EX00084,ARV00844,2021-05-13,2021-07-12,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2021-08-19,D01,DES006,LOC02,Exited
+EX00085,ARV00840,2021-05-15,2021-05-15,60,0,Involuntary,Absconding,Conduct,No,3.0,Not Applicable,No,No,2021-06-13,D02,DES019,LOC02,Exited
+EX00086,ARV00519,2021-05-17,2021-08-15,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Funded Startup,Review Required,Yes,2021-09-18,D07,DES083,LOC03,Exited
+EX00087,ARV00608,2021-05-21,2021-07-20,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2021-08-28,D01,DES007,LOC02,Exited
+EX00088,ARV00561,2021-05-25,2021-06-15,60,21,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2021-07-10,D06,DES067,LOC06,Exited
+EX00089,ARV00256,2021-05-28,2021-08-26,90,90,Voluntary,Better Compensation,Compensation,Yes,5.0,Direct Competitor,Yes,Yes,2021-10-02,D07,DES082,LOC02,Exited
+EX00090,ARV00691,2021-05-31,2021-07-30,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2021-09-05,D03,DES028,LOC06,Exited
+EX00091,ARV00043,2021-06-01,2021-08-30,90,90,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2021-10-08,D04,DES048,LOC03,Exited
+EX00092,ARV00403,2021-06-04,2021-09-02,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2021-10-03,D03,DES038,LOC01,Exited
+EX00093,ARV00979,2021-06-07,2021-09-05,90,90,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2021-10-02,D04,DES048,LOC03,Exited
+EX00094,ARV00751,2021-06-07,2021-08-06,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-09-20,D07,DES081,LOC04,Exited
+EX00095,ARV00303,2021-06-07,2021-08-06,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2021-09-04,D01,DES010,LOC01,Exited
+EX00096,ARV00120,2021-06-09,2021-07-30,90,51,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2021-09-13,D03,DES036,LOC01,Exited
+EX00097,ARV00133,2021-06-09,2021-08-08,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,No,2021-09-20,D01,DES008,LOC02,Exited
+EX00098,ARV01067,2021-06-13,2021-06-28,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2021-08-12,D02,DES020,LOC05,Exited
+EX00099,ARV00968,2021-06-14,2021-08-13,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2021-09-11,D02,DES019,LOC06,Exited
+EX00100,ARV00576,2021-06-14,2021-08-13,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-09-25,D01,DES008,LOC02,Exited
+EX00101,ARV00569,2021-06-16,2021-08-15,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2021-09-15,D01,DES005,LOC01,Exited
+EX00102,ARV00774,2021-06-18,2021-08-17,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2021-09-28,D06,DES070,LOC05,Exited
+EX00103,ARV00838,2021-06-21,2021-08-20,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Not Disclosed,Yes,Yes,2021-10-01,D02,DES020,LOC03,Exited
+EX00104,ARV00834,2021-06-21,2021-08-20,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Direct Competitor,Review Required,No,2021-09-16,D01,DES004,LOC03,Exited
+EX00105,ARV00037,2021-06-21,2021-08-26,90,66,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2021-09-30,D02,DES024,LOC01,Exited
+EX00106,ARV00072,2021-06-22,2021-08-21,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,1.0,IT Services Company,Review Required,Yes,2021-09-15,D07,DES080,LOC03,Exited
+EX00107,ARV00616,2021-06-22,2021-09-20,90,90,Voluntary,Better Compensation,Compensation,No,1.0,Global Capability Center (GCC),Review Required,Yes,2021-11-03,D01,DES012,LOC02,Exited
+EX00108,ARV00419,2021-06-22,2021-09-20,90,90,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2021-10-30,D01,DES011,LOC01,Exited
+EX00109,ARV00839,2021-06-22,2021-07-25,60,33,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2021-08-21,D06,DES067,LOC01,Exited
+EX00110,ARV00742,2021-06-23,2021-08-22,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2021-09-29,D01,DES005,LOC01,Exited
+EX00111,ARV00658,2021-06-24,2021-07-24,60,30,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2021-08-27,D03,DES032,LOC02,Exited
+EX00112,ARV00857,2021-06-28,2021-08-27,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-09-27,D06,DES067,LOC03,Exited
+EX00113,ARV00484,2021-06-28,2021-08-27,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2021-09-29,D02,DES022,LOC04,Exited
+EX00114,ARV00062,2021-06-30,2021-06-30,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,1.0,Not Applicable,No,No,2021-07-25,D10,DES116,LOC02,Exited
+EX00115,ARV00686,2021-07-02,2021-08-31,60,60,Voluntary,Health Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2021-10-01,D03,DES028,LOC02,Exited
+EX00116,ARV00375,2021-07-02,2021-08-31,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Funded Startup,Yes,Yes,2021-09-29,D03,DES029,LOC04,Exited
+EX00117,ARV00782,2021-07-05,2021-09-03,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2021-10-14,D01,DES007,LOC01,Exited
+EX00118,ARV00792,2021-07-05,2021-08-17,60,43,Voluntary,Manager / Team Issues,Work Environment,No,2.0,Product MNC,Review Required,Yes,2021-09-14,D01,DES009,LOC02,Exited
+EX00119,ARV00791,2021-07-05,2021-09-03,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2021-10-07,D11,DES124,LOC02,Exited
+EX00120,ARV00614,2021-07-12,2021-09-10,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2021-10-14,D07,DES078,LOC01,Exited
+EX00121,ARV00477,2021-07-14,2021-09-12,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2021-10-14,D06,DES067,LOC01,Exited
+EX00122,ARV00187,2021-07-14,2021-10-12,90,90,Voluntary,Better Compensation,Compensation,No,2.0,Not Disclosed,Review Required,Yes,2021-11-25,D06,DES073,LOC05,Exited
+EX00123,ARV00619,2021-07-16,2021-09-14,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2021-10-25,D04,DES042,LOC01,Exited
+EX00124,ARV01084,2021-07-17,2021-08-01,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2021-09-04,D11,DES124,LOC01,Exited
+EX00125,ARV00855,2021-07-19,2021-09-17,60,60,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,No,2021-10-16,D06,DES067,LOC02,Exited
+EX00126,ARV00383,2021-07-20,2021-09-10,60,52,Voluntary,Relocation / Moving Cities,Personal,Yes,5.0,Funded Startup,Yes,Yes,2021-10-16,D01,DES009,LOC02,Exited
+EX00127,ARV00249,2021-07-20,2021-09-01,60,43,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,Yes,2021-10-11,D06,DES067,LOC04,Exited
+EX00128,ARV00426,2021-07-26,2021-08-15,60,20,Voluntary,Manager / Team Issues,Work Environment,No,2.0,Product MNC,Review Required,Yes,2021-09-12,D07,DES078,LOC01,Exited
+EX00129,ARV00392,2021-07-26,2021-08-30,90,35,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2021-09-29,D04,DES048,LOC03,Exited
+EX00130,ARV00372,2021-07-26,2021-09-24,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-10-24,D06,DES067,LOC05,Exited
+EX00131,ARV00159,2021-07-26,2021-09-15,60,51,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,No,2021-10-13,D03,DES029,LOC04,Exited
+EX00132,ARV00427,2021-07-29,2021-10-03,90,66,Voluntary,Better Compensation,Compensation,No,2.0,Global Capability Center (GCC),Review Required,Yes,2021-11-08,D03,DES036,LOC03,Exited
+EX00133,ARV00652,2021-08-02,2021-10-01,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Product MNC,Review Required,Yes,2021-10-30,D01,DES006,LOC02,Exited
+EX00134,ARV00175,2021-08-02,2021-10-01,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,No,2021-11-09,D02,DES022,LOC06,Exited
+EX00135,ARV00785,2021-08-02,2021-10-01,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Funded Startup,Yes,Yes,2021-10-28,D01,DES009,LOC06,Exited
+EX00136,ARV01065,2021-08-03,2021-10-02,60,60,Voluntary,Career Growth / Promotion,Career,No,,Global Capability Center (GCC),Yes,Yes,2021-11-11,D01,DES007,LOC01,Exited
+EX00137,ARV01017,2021-08-05,2021-10-04,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2021-11-07,D08,DES090,LOC06,Exited
+EX00138,ARV00393,2021-08-05,2021-10-04,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2021-11-09,D06,DES070,LOC01,Exited
+EX00139,ARV00926,2021-08-13,2021-10-12,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2021-11-23,D02,DES020,LOC03,Exited
+EX00140,ARV00049,2021-08-15,2021-09-14,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2021-10-17,D09,DES103,LOC02,Exited
+EX00141,ARV00778,2021-08-16,2021-09-26,60,41,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2021-10-28,D01,DES008,LOC01,Exited
+EX00142,ARV00265,2021-08-16,2021-09-29,60,44,Voluntary,Better Compensation,Compensation,No,1.0,IT Services Company,Review Required,Yes,2021-10-29,D01,DES008,LOC02,Exited
+EX00143,ARV00179,2021-08-16,2021-11-14,90,90,Voluntary,Health Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2021-12-15,D02,DES024,LOC01,Exited
+EX00144,ARV00786,2021-08-17,2021-10-16,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2021-11-30,D01,DES008,LOC02,Exited
+EX00145,ARV00356,2021-08-20,2021-10-19,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2021-11-22,D06,DES067,LOC05,Exited
+EX00146,ARV00807,2021-08-24,2021-10-23,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,No,2021-11-17,D01,DES006,LOC03,Exited
+EX00147,ARV00604,2021-08-24,2021-10-23,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,No,2021-11-18,D01,DES005,LOC01,Exited
+EX00148,ARV00223,2021-08-25,2021-09-27,60,33,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2021-11-08,D02,DES022,LOC01,Exited
+EX00149,ARV00594,2021-09-03,2021-11-02,60,60,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,No,2021-11-28,D06,DES068,LOC02,Exited
+EX00150,ARV00116,2021-09-04,2021-09-04,90,0,Involuntary,Absconding,Conduct,No,1.0,Not Applicable,No,No,2021-10-09,D01,DES013,LOC06,Exited
+EX00151,ARV00971,2021-09-06,2021-11-05,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2021-12-17,D06,DES066,LOC05,Exited
+EX00152,ARV00870,2021-09-07,2021-09-28,60,21,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2021-11-10,D07,DES081,LOC04,Exited
+EX00153,ARV00168,2021-09-08,2021-12-07,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,No,2022-01-13,D01,DES011,LOC06,Exited
+EX00154,ARV00511,2021-09-13,2021-11-12,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Not Disclosed,Yes,Yes,2021-12-11,D06,DES067,LOC04,Exited
+EX00155,ARV00482,2021-09-13,2021-11-12,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Not Disclosed,Review Required,Yes,2021-12-20,D01,DES006,LOC03,Exited
+EX00156,ARV00357,2021-09-13,2021-11-12,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,IT Services Company,Yes,Yes,2021-12-18,D02,DES020,LOC06,Exited
+EX00157,ARV00166,2021-09-13,2021-10-29,90,46,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,IT Services Company,Yes,Yes,2021-11-27,D04,DES048,LOC05,Exited
+EX00158,ARV01146,2021-09-13,2021-11-12,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,No,2021-12-16,D01,DES004,LOC06,Exited
+EX00159,ARV00143,2021-09-13,2021-10-18,90,35,Voluntary,Better Compensation,Compensation,No,2.0,IT Services Company,Review Required,Yes,2021-11-27,D01,DES015,LOC05,Exited
+EX00160,ARV00297,2021-09-13,2021-11-12,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,Yes,2021-12-24,D01,DES008,LOC05,Exited
+EX00161,ARV00687,2021-09-13,2021-11-12,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2021-12-08,D03,DES029,LOC01,Exited
+EX00162,ARV00227,2021-09-16,2021-11-15,60,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,Yes,2021-12-29,D11,DES127,LOC01,Exited
+EX00163,ARV00048,2021-09-16,2021-11-15,60,60,Voluntary,Better Compensation,Compensation,No,2.0,IT Services Company,Review Required,Yes,2021-12-11,D07,DES080,LOC05,Exited
+EX00164,ARV00064,2021-09-17,2021-11-16,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2021-12-30,D03,DES032,LOC01,Exited
+EX00165,ARV00358,2021-09-19,2021-10-19,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2021-11-14,D02,DES023,LOC04,Exited
+EX00166,ARV00714,2021-09-20,2021-11-19,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,IT Services Company,Yes,No,2021-12-17,D01,DES005,LOC01,Exited
+EX00167,ARV01036,2021-09-23,2021-11-08,60,46,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2021-12-05,D07,DES078,LOC01,Exited
+EX00168,ARV00415,2021-09-23,2021-11-22,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,IT Services Company,Yes,Yes,2021-12-31,D02,DES021,LOC06,Exited
+EX00169,ARV00537,2021-09-24,2021-11-23,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-12-23,D01,DES007,LOC05,Exited
+EX00170,ARV00288,2021-09-24,2021-11-23,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2021-12-21,D08,DES092,LOC01,Exited
+EX00171,ARV00752,2021-09-28,2021-11-18,60,51,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,No,2021-12-15,D07,DES078,LOC03,Exited
+EX00172,ARV00675,2021-09-28,2021-11-27,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-01-07,D03,DES029,LOC02,Exited
+EX00173,ARV00612,2021-10-04,2021-11-12,60,39,Voluntary,Career Growth / Promotion,Career,Yes,4.0,IT Services Company,Yes,No,2021-12-12,D02,DES023,LOC03,Exited
+EX00174,ARV00801,2021-10-04,2021-12-03,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Funded Startup,Yes,Yes,2022-01-04,D02,DES021,LOC03,Exited
+EX00175,ARV00235,2021-10-05,2021-12-04,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2021-12-29,D01,DES010,LOC03,Exited
+EX00176,ARV00901,2021-10-07,2022-01-05,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,No,2022-02-15,D06,DES073,LOC01,Exited
+EX00177,ARV01137,2021-10-08,2021-12-07,60,60,Voluntary,Career Growth / Promotion,Career,No,,Product MNC,Yes,Yes,2022-01-11,D06,DES066,LOC01,Exited
+EX00178,ARV00989,2021-10-08,2021-12-07,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,,Overseas Employer,Yes,Yes,2022-01-03,D02,DES022,LOC01,Exited
+EX00179,ARV01046,2021-10-12,2021-12-11,60,60,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2022-01-09,D01,DES004,LOC01,Exited
+EX00180,ARV01172,2021-10-18,2021-12-17,60,60,Voluntary,Better Compensation,Compensation,No,,Funded Startup,Yes,Yes,2022-01-22,D03,DES028,LOC04,Exited
+EX00181,ARV00908,2021-10-18,2021-12-07,60,50,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2022-01-06,D11,DES124,LOC05,Exited
+EX00182,ARV00606,2021-10-18,2021-12-17,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-01-16,D02,DES022,LOC05,Exited
+EX00183,ARV00525,2021-10-18,2021-12-17,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2022-01-20,D03,DES033,LOC03,Exited
+EX00184,ARV00084,2021-10-18,2021-12-17,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-01-21,D07,DES081,LOC04,Exited
+EX00185,ARV00823,2021-10-18,2021-12-17,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2022-01-31,D01,DES005,LOC05,Exited
+EX00186,ARV00299,2021-10-21,2021-10-21,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,1.0,Not Applicable,No,No,2021-11-23,D06,DES069,LOC03,Exited
+EX00187,ARV00192,2021-10-21,2021-12-20,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-01-16,D06,DES067,LOC02,Exited
+EX00188,ARV00836,2021-10-29,2021-12-28,60,60,Voluntary,Health Reasons,Personal,No,3.0,Career Break,Yes,No,2022-02-10,D06,DES066,LOC03,Exited
+EX00189,ARV00315,2021-11-08,2022-02-06,90,90,Voluntary,Career Growth / Promotion,Career,Yes,4.0,IT Services Company,Yes,Yes,2022-03-14,D05,DES063,LOC02,Exited
+EX00190,ARV00699,2021-11-09,2022-01-08,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2022-02-12,D01,DES007,LOC05,Exited
+EX00191,ARV00100,2021-11-09,2021-12-09,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2022-01-13,D01,DES011,LOC03,Exited
+EX00192,ARV00508,2021-11-09,2021-12-08,60,29,Voluntary,Health Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2022-01-11,D04,DES045,LOC06,Exited
+EX00193,ARV00359,2021-11-09,2021-12-02,60,23,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,IT Services Company,Yes,Yes,2021-12-28,D01,DES008,LOC05,Exited
+EX00194,ARV00907,2021-11-10,2022-01-09,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,No,2022-02-10,D06,DES067,LOC05,Exited
+EX00195,ARV00313,2021-11-12,2021-12-13,60,31,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,Yes,2022-01-24,D01,DES008,LOC02,Exited
+EX00196,ARV00455,2021-11-15,2021-12-22,90,37,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,No,2022-01-26,D01,DES011,LOC02,Exited
+EX00197,ARV00157,2021-11-15,2022-01-14,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2022-02-10,D01,DES008,LOC01,Exited
+EX00198,ARV01073,2021-11-16,2022-01-15,60,60,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2022-02-10,D01,DES010,LOC05,Exited
+EX00199,ARV00956,2021-11-19,2022-01-18,60,60,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2022-03-01,D09,DES105,LOC03,Exited
+EX00200,ARV00173,2021-11-22,2022-01-21,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2022-02-17,D04,DES043,LOC02,Exited
+EX00201,ARV00337,2021-11-24,2022-01-23,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Product MNC,Review Required,Yes,2022-02-17,D05,DES060,LOC01,Exited
+EX00202,ARV01033,2021-11-26,2022-01-25,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2022-02-22,D01,DES005,LOC02,Exited
+EX00203,ARV00729,2021-11-26,2022-01-21,60,56,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,Direct Competitor,Yes,Yes,2022-02-27,D01,DES007,LOC04,Exited
+EX00204,ARV00812,2021-11-29,2022-01-28,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,Yes,2022-02-22,D10,DES113,LOC02,Exited
+EX00205,ARV00731,2021-12-01,2022-01-30,60,60,Voluntary,Better Compensation,Compensation,Yes,5.0,Not Disclosed,Yes,Yes,2022-03-06,D01,DES004,LOC03,Exited
+EX00206,ARV00533,2021-12-02,2022-01-31,60,60,Voluntary,Health Reasons,Personal,No,2.0,Career Break,Review Required,Yes,2022-03-11,D12,DES133,LOC01,Exited
+EX00207,ARV01175,2021-12-03,2021-12-18,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-01-29,D01,DES004,LOC02,Exited
+EX00208,ARV00041,2021-12-07,2022-01-06,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2022-02-13,D01,DES011,LOC03,Exited
+EX00209,ARV00307,2021-12-10,2022-02-08,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-03-12,D04,DES045,LOC04,Exited
+EX00210,ARV00610,2021-12-10,2022-01-12,60,33,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,Yes,2022-02-23,D01,DES009,LOC01,Exited
+EX00211,ARV01170,2021-12-10,2021-12-25,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-01-20,D02,DES019,LOC02,Exited
+EX00212,ARV01023,2021-12-13,2022-02-11,60,60,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2022-03-11,D04,DES045,LOC01,Exited
+EX00213,ARV00180,2021-12-17,2022-01-21,90,35,Voluntary,Better Compensation,Compensation,Yes,5.0,Funded Startup,Yes,Yes,2022-02-25,D07,DES082,LOC04,Exited
+EX00214,ARV00945,2021-12-17,2022-01-21,60,35,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-02-15,D01,DES004,LOC05,Exited
+EX00215,ARV00136,2021-12-22,2022-03-22,90,90,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Funded Startup,Yes,Yes,2022-04-16,D01,DES013,LOC02,Exited
+EX00216,ARV00342,2021-12-22,2022-02-20,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-04-04,D01,DES005,LOC05,Exited
+EX00217,ARV00916,2021-12-23,2022-02-21,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2022-03-21,D02,DES019,LOC01,Exited
+EX00218,ARV00808,2021-12-24,2022-01-14,60,21,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-02-17,D03,DES029,LOC03,Exited
+EX00219,ARV00677,2021-12-27,2022-02-09,60,44,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Not Disclosed,Yes,Yes,2022-03-19,D10,DES117,LOC03,Exited
+EX00220,ARV00494,2022-01-04,2022-02-11,60,38,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2022-03-16,D01,DES005,LOC02,Exited
+EX00221,ARV00596,2022-01-05,2022-03-06,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-04-18,D06,DES066,LOC02,Exited
+EX00222,ARV00673,2022-01-05,2022-02-14,60,40,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-03-15,D01,DES008,LOC06,Exited
+EX00223,ARV00649,2022-01-06,2022-02-13,60,38,Voluntary,Health Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2022-03-29,D06,DES068,LOC02,Exited
+EX00224,ARV00953,2022-01-07,2022-01-29,60,22,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2022-03-13,D01,DES004,LOC02,Exited
+EX00225,ARV01053,2022-01-10,2022-04-10,90,90,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2022-05-22,D01,DES011,LOC03,Exited
+EX00226,ARV00485,2022-01-10,2022-02-09,60,30,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2022-03-14,D02,DES023,LOC02,Exited
+EX00227,ARV00688,2022-01-10,2022-04-10,90,90,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,No,2022-05-06,D07,DES082,LOC01,Exited
+EX00228,ARV01134,2022-01-10,2022-03-11,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,No,2022-04-11,D01,DES004,LOC03,Exited
+EX00229,ARV01090,2022-01-12,2022-03-13,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-04-20,D05,DES055,LOC02,Exited
+EX00230,ARV00922,2022-01-13,2022-03-14,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Direct Competitor,Yes,No,2022-04-18,D07,DES079,LOC04,Exited
+EX00231,ARV00832,2022-01-17,2022-03-18,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2022-04-25,D02,DES020,LOC01,Exited
+EX00232,ARV00316,2022-01-17,2022-04-03,90,76,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-05-01,D01,DES011,LOC05,Exited
+EX00233,ARV00150,2022-01-17,2022-03-18,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2022-04-21,D01,DES006,LOC01,Exited
+EX00234,ARV00635,2022-01-17,2022-02-28,90,42,Voluntary,Better Compensation,Compensation,Yes,4.0,Direct Competitor,Yes,Yes,2022-04-14,D07,DES083,LOC04,Exited
+EX00235,ARV00366,2022-01-18,2022-02-18,60,31,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2022-03-21,D01,DES007,LOC02,Exited
+EX00236,ARV00498,2022-01-20,2022-03-21,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,2.0,Overseas Employer,Review Required,Yes,2022-05-02,D01,DES006,LOC01,Exited
+EX00237,ARV00661,2022-01-27,2022-03-28,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2022-04-22,D04,DES046,LOC03,Exited
+EX00238,ARV00202,2022-01-27,2022-04-05,90,68,Voluntary,Personal / Family Reasons,Personal,No,2.0,Career Break,Review Required,Yes,2022-05-15,D03,DES035,LOC01,Exited
+EX00239,ARV00716,2022-01-27,2022-03-28,60,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,Yes,2022-05-11,D09,DES104,LOC02,Exited
+EX00240,ARV00394,2022-01-27,2022-03-28,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-05-10,D01,DES010,LOC02,Exited
+EX00241,ARV01165,2022-01-28,2022-02-12,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-03-17,D01,DES004,LOC02,Exited
+EX00242,ARV00543,2022-01-28,2022-03-29,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2022-05-10,D02,DES022,LOC05,Exited
+EX00243,ARV00829,2022-01-28,2022-03-29,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-05-09,D07,DES076,LOC04,Exited
+EX00244,ARV00201,2022-01-31,2022-05-01,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,IT Services Company,Yes,Yes,2022-06-14,D05,DES064,LOC01,Exited
+EX00245,ARV00178,2022-02-04,2022-03-16,60,40,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-04-20,D01,DES010,LOC02,Exited
+EX00246,ARV00998,2022-02-04,2022-04-05,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Not Disclosed,Yes,No,2022-05-01,D04,DES047,LOC06,Exited
+EX00247,ARV00578,2022-02-05,2022-02-05,60,0,Involuntary,Absconding,Conduct,No,1.0,Not Applicable,No,No,2022-03-20,D01,DES005,LOC03,Exited
+EX00248,ARV00937,2022-02-08,2022-04-09,60,60,Voluntary,Career Growth / Promotion,Career,No,,Not Disclosed,Yes,Yes,2022-05-06,D07,DES078,LOC04,Exited
+EX00249,ARV01255,2022-02-09,2022-05-10,90,90,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,Yes,2022-06-12,D07,DES082,LOC04,Exited
+EX00250,ARV01002,2022-02-09,2022-04-10,60,60,Voluntary,Career Growth / Promotion,Career,No,,IT Services Company,Yes,Yes,2022-05-20,D05,DES054,LOC01,Exited
+EX00251,ARV01159,2022-02-10,2022-03-16,60,34,Voluntary,Relocation / Moving Cities,Personal,No,,Global Capability Center (GCC),Yes,Yes,2022-04-20,D01,DES004,LOC03,Exited
+EX00252,ARV01054,2022-02-10,2022-05-11,90,90,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,No,2022-06-15,D01,DES011,LOC05,Exited
+EX00253,ARV00454,2022-02-10,2022-04-11,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,No,2022-05-23,D07,DES076,LOC03,Exited
+EX00254,ARV00999,2022-02-11,2022-04-12,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,Global Capability Center (GCC),Yes,No,2022-05-14,D01,DES009,LOC01,Exited
+EX00255,ARV00877,2022-02-14,2022-04-15,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2022-05-27,D02,DES020,LOC03,Exited
+EX00256,ARV01181,2022-02-14,2022-04-15,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-05-28,D03,DES030,LOC01,Exited
+EX00257,ARV00412,2022-02-14,2022-04-15,60,60,Voluntary,Personal / Family Reasons,Personal,No,2.0,Career Break,Review Required,Yes,2022-05-14,D01,DES006,LOC04,Exited
+EX00258,ARV00515,2022-02-15,2022-04-16,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2022-05-22,D08,DES093,LOC06,Exited
+EX00259,ARV00741,2022-02-16,2022-04-17,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-06-01,D08,DES089,LOC01,Exited
+EX00260,ARV00094,2022-02-21,2022-05-22,90,90,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,No,2022-06-21,D07,DES082,LOC01,Exited
+EX00261,ARV00738,2022-02-21,2022-04-22,60,60,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2022-06-05,D01,DES009,LOC01,Exited
+EX00262,ARV00662,2022-02-22,2022-04-12,60,49,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-05-26,D02,DES021,LOC01,Exited
+EX00263,ARV00264,2022-02-23,2022-04-11,60,47,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-05-19,D01,DES005,LOC02,Exited
+EX00264,ARV01156,2022-02-23,2022-04-24,60,60,Voluntary,Health Reasons,Personal,No,,Career Break,Yes,Yes,2022-05-31,D03,DES028,LOC01,Exited
+EX00265,ARV00609,2022-02-24,2022-04-25,60,60,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,Yes,2022-06-03,D04,DES047,LOC03,Exited
+EX00266,ARV01188,2022-02-25,2022-03-12,90,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-04-22,D03,DES037,LOC03,Exited
+EX00267,ARV00208,2022-02-25,2022-04-24,60,58,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-05-31,D07,DES080,LOC03,Exited
+EX00268,ARV01243,2022-02-28,2022-05-29,90,90,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2022-07-02,D04,DES049,LOC06,Exited
+EX00269,ARV00542,2022-02-28,2022-04-21,60,52,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2022-05-28,D06,DES070,LOC01,Exited
+EX00270,ARV00377,2022-03-01,2022-05-30,90,90,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Global Capability Center (GCC),Review Required,Yes,2022-06-29,D01,DES012,LOC03,Exited
+EX00271,ARV00693,2022-03-02,2022-04-01,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2022-04-29,D05,DES056,LOC01,Exited
+EX00272,ARV01125,2022-03-03,2022-05-02,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-06-14,D03,DES028,LOC01,Exited
+EX00273,ARV00295,2022-03-04,2022-04-25,60,52,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,IT Services Company,Review Required,No,2022-05-23,D03,DES029,LOC04,Exited
+EX00274,ARV01195,2022-03-07,2022-05-06,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2022-06-13,D01,DES008,LOC01,Exited
+EX00275,ARV00769,2022-03-07,2022-05-06,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Direct Competitor,Yes,Yes,2022-06-10,D07,DES078,LOC03,Exited
+EX00276,ARV00325,2022-03-11,2022-05-10,60,60,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Product MNC,Yes,Yes,2022-06-08,D02,DES022,LOC01,Exited
+EX00277,ARV01328,2022-03-11,2022-05-10,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,,Overseas Employer,Yes,Yes,2022-06-07,D01,DES006,LOC03,Exited
+EX00278,ARV00873,2022-03-14,2022-05-13,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2022-06-20,D06,DES066,LOC05,Exited
+EX00279,ARV00725,2022-03-14,2022-05-13,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,Yes,2022-06-08,D09,DES103,LOC01,Exited
+EX00280,ARV00567,2022-03-14,2022-05-13,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-06-24,D06,DES066,LOC06,Exited
+EX00281,ARV00518,2022-03-16,2022-05-15,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2022-06-29,D08,DES088,LOC06,Exited
+EX00282,ARV01016,2022-03-17,2022-05-15,60,59,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2022-06-16,D02,DES019,LOC02,Exited
+EX00283,ARV00689,2022-03-21,2022-05-14,60,54,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2022-06-15,D06,DES066,LOC05,Exited
+EX00284,ARV00707,2022-03-21,2022-05-20,60,60,Voluntary,Manager / Team Issues,Work Environment,No,2.0,Global Capability Center (GCC),Review Required,Yes,2022-06-14,D02,DES020,LOC01,Exited
+EX00285,ARV00492,2022-03-21,2022-06-19,90,90,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2022-07-30,D06,DES071,LOC05,Exited
+EX00286,ARV00420,2022-03-21,2022-05-20,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2022-06-25,D01,DES009,LOC03,Exited
+EX00287,ARV01026,2022-03-23,2022-05-06,60,44,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-06-10,D06,DES067,LOC03,Exited
+EX00288,ARV00711,2022-03-23,2022-05-14,60,52,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2022-06-20,D01,DES006,LOC03,Exited
+EX00289,ARV00355,2022-03-24,2022-05-23,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-06-19,D03,DES032,LOC02,Exited
+EX00290,ARV00211,2022-03-24,2022-05-23,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2022-07-06,D01,DES008,LOC03,Exited
+EX00291,ARV00618,2022-03-25,2022-05-24,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Direct Competitor,Review Required,Yes,2022-06-24,D07,DES078,LOC05,Exited
+EX00292,ARV00957,2022-03-28,2022-05-27,60,60,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2022-07-07,D03,DES028,LOC02,Exited
+EX00293,ARV00324,2022-03-29,2022-05-28,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-06-28,D01,DES005,LOC03,Exited
+EX00294,ARV01099,2022-03-29,2022-05-05,60,37,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,Yes,2022-06-07,D07,DES080,LOC04,Exited
+EX00295,ARV00969,2022-04-04,2022-05-29,60,55,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,Yes,2022-07-01,D06,DES066,LOC01,Exited
+EX00296,ARV01252,2022-04-05,2022-06-04,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,Yes,2022-07-04,D04,DES045,LOC03,Exited
+EX00297,ARV01007,2022-04-05,2022-06-04,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Not Disclosed,Yes,Yes,2022-07-04,D04,DES041,LOC02,Exited
+EX00298,ARV01012,2022-04-07,2022-04-27,60,20,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2022-05-30,D06,DES067,LOC06,Exited
+EX00299,ARV00014,2022-04-08,2022-06-30,90,83,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,No,2022-07-29,D01,DES011,LOC02,Exited
+EX00300,ARV01277,2022-04-08,2022-06-07,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,No,2022-07-14,D05,DES055,LOC02,Exited
+EX00301,ARV00128,2022-04-11,2022-07-10,90,90,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,Funded Startup,Yes,Yes,2022-08-19,D02,DES024,LOC02,Exited
+EX00302,ARV01349,2022-04-13,2022-04-28,90,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-05-26,D07,DES083,LOC05,Exited
+EX00303,ARV00435,2022-04-18,2022-06-17,60,60,Voluntary,Better Compensation,Compensation,No,2.0,IT Services Company,Review Required,Yes,2022-07-19,D01,DES005,LOC04,Exited
+EX00304,ARV00722,2022-04-18,2022-06-17,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-07-17,D01,DES006,LOC02,Exited
+EX00305,ARV00884,2022-04-18,2022-06-17,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2022-07-12,D01,DES005,LOC01,Exited
+EX00306,ARV00727,2022-04-19,2022-06-18,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2022-07-13,D08,DES090,LOC03,Exited
+EX00307,ARV01227,2022-04-19,2022-05-04,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-06-08,D06,DES066,LOC01,Exited
+EX00308,ARV01019,2022-04-22,2022-06-21,60,60,Voluntary,Personal / Family Reasons,Personal,No,2.0,Not Disclosed,Review Required,Yes,2022-07-31,D01,DES007,LOC02,Exited
+EX00309,ARV00215,2022-04-25,2022-06-02,60,38,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2022-07-15,D11,DES126,LOC03,Exited
+EX00310,ARV00958,2022-04-25,2022-05-28,90,33,Voluntary,Work-Life Balance / Workload,Work Environment,No,1.0,Funded Startup,Review Required,Yes,2022-06-26,D01,DES011,LOC02,Exited
+EX00311,ARV00917,2022-04-29,2022-05-29,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2022-06-29,D05,DES054,LOC03,Exited
+EX00312,ARV01171,2022-05-02,2022-05-23,60,21,Voluntary,Better Compensation,Compensation,Yes,4.0,Direct Competitor,Yes,No,2022-07-07,D01,DES004,LOC03,Exited
+EX00313,ARV01290,2022-05-02,2022-07-01,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Global Capability Center (GCC),Yes,No,2022-08-03,D06,DES066,LOC05,Exited
+EX00314,ARV00141,2022-05-02,2022-07-01,60,60,Voluntary,Manager / Team Issues,Work Environment,No,2.0,Not Disclosed,Review Required,Yes,2022-08-11,D09,DES103,LOC04,Exited
+EX00315,ARV00439,2022-05-04,2022-07-03,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Not Disclosed,Yes,Yes,2022-08-07,D01,DES008,LOC01,Exited
+EX00316,ARV00500,2022-05-05,2022-06-22,60,48,Voluntary,Better Compensation,Compensation,Yes,5.0,Not Disclosed,Yes,Yes,2022-07-20,D01,DES008,LOC05,Exited
+EX00317,ARV01189,2022-05-06,2022-07-05,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,No,2022-08-12,D01,DES008,LOC04,Exited
+EX00318,ARV00516,2022-05-08,2022-05-08,60,0,Involuntary,Absconding,Conduct,No,1.0,Not Applicable,No,No,2022-06-19,D01,DES007,LOC03,Exited
+EX00319,ARV01008,2022-05-09,2022-05-09,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,1.0,Not Applicable,No,No,2022-06-17,D06,DES066,LOC04,Exited
+EX00320,ARV00990,2022-05-10,2022-07-09,60,60,Voluntary,Onsite / Overseas Opportunity,Career,Yes,5.0,Overseas Employer,Yes,Yes,2022-08-10,D01,DES008,LOC01,Exited
+EX00321,ARV00217,2022-05-13,2022-08-11,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2022-09-07,D07,DES082,LOC04,Exited
+EX00322,ARV00421,2022-05-17,2022-07-16,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-08-13,D03,DES034,LOC02,Exited
+EX00323,ARV00490,2022-05-19,2022-08-17,90,90,Voluntary,Better Compensation,Compensation,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2022-09-15,D10,DES118,LOC04,Exited
+EX00324,ARV00547,2022-05-19,2022-07-18,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2022-08-16,D05,DES054,LOC01,Exited
+EX00325,ARV01209,2022-05-23,2022-06-22,60,30,Voluntary,Relocation / Moving Cities,Personal,No,3.0,IT Services Company,Yes,Yes,2022-07-24,D06,DES066,LOC03,Exited
+EX00326,ARV01145,2022-05-24,2022-07-23,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Direct Competitor,Review Required,No,2022-08-22,D06,DES066,LOC04,Exited
+EX00327,ARV01323,2022-05-27,2022-07-18,90,52,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Direct Competitor,Yes,Yes,2022-08-21,D07,DES084,LOC03,Exited
+EX00328,ARV00911,2022-05-27,2022-07-26,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2022-08-20,D01,DES008,LOC03,Exited
+EX00329,ARV00153,2022-06-01,2022-07-31,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-08-29,D01,DES008,LOC04,Exited
+EX00330,ARV01247,2022-06-02,2022-08-01,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2022-09-10,D01,DES004,LOC05,Exited
+EX00331,ARV00060,2022-06-03,2022-09-01,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-10-12,D07,DES082,LOC05,Exited
+EX00332,ARV01127,2022-06-06,2022-08-05,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Product MNC,Review Required,Yes,2022-09-03,D01,DES004,LOC05,Exited
+EX00333,ARV00814,2022-06-07,2022-08-06,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,No,2022-09-04,D01,DES007,LOC04,Exited
+EX00334,ARV00066,2022-06-09,2022-09-07,90,90,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2022-10-15,D07,DES083,LOC03,Exited
+EX00335,ARV01014,2022-06-10,2022-08-09,60,60,Voluntary,Better Compensation,Compensation,No,1.0,Product MNC,Review Required,No,2022-09-20,D04,DES042,LOC01,Exited
+EX00336,ARV00991,2022-06-13,2022-08-12,60,60,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,No,2022-09-22,D11,DES127,LOC02,Exited
+EX00337,ARV01048,2022-06-13,2022-08-12,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-09-11,D03,DES028,LOC03,Exited
+EX00338,ARV01031,2022-06-13,2022-07-22,60,39,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2022-08-26,D11,DES127,LOC03,Exited
+EX00339,ARV00228,2022-06-14,2022-08-05,90,52,Voluntary,Health Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2022-09-16,D03,DES036,LOC05,Exited
+EX00340,ARV00847,2022-06-14,2022-09-12,90,90,Voluntary,Manager / Team Issues,Work Environment,No,2.0,Not Disclosed,Review Required,Yes,2022-10-22,D09,DES107,LOC06,Exited
+EX00341,ARV01302,2022-06-16,2022-08-15,60,60,Voluntary,Health Reasons,Personal,No,,Career Break,Yes,Yes,2022-09-13,D07,DES077,LOC05,Exited
+EX00342,ARV00279,2022-06-16,2022-08-15,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-09-14,D01,DES009,LOC01,Exited
+EX00343,ARV00416,2022-06-16,2022-08-15,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2022-09-13,D03,DES033,LOC03,Exited
+EX00344,ARV00261,2022-06-19,2022-07-19,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2022-08-28,D01,DES008,LOC03,Exited
+EX00345,ARV01325,2022-06-20,2022-09-18,90,90,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2022-10-24,D07,DES082,LOC04,Exited
+EX00346,ARV00379,2022-06-21,2022-08-20,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-09-19,D01,DES008,LOC02,Exited
+EX00347,ARV01020,2022-06-22,2022-08-21,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,No,2022-09-20,D01,DES005,LOC03,Exited
+EX00348,ARV00276,2022-06-27,2022-08-26,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Not Disclosed,Yes,Yes,2022-09-20,D05,DES056,LOC03,Exited
+EX00349,ARV00158,2022-06-27,2022-08-26,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-09-26,D06,DES070,LOC01,Exited
+EX00350,ARV01155,2022-06-28,2022-08-11,60,44,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2022-09-22,D01,DES004,LOC03,Exited
+EX00351,ARV01314,2022-07-04,2022-09-02,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Not Disclosed,Yes,Yes,2022-09-27,D01,DES005,LOC04,Exited
+EX00352,ARV00245,2022-07-04,2022-08-18,60,45,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2022-09-30,D01,DES008,LOC01,Exited
+EX00353,ARV00680,2022-07-04,2022-09-02,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2022-10-02,D05,DES060,LOC03,Exited
+EX00354,ARV00320,2022-07-04,2022-08-13,60,40,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2022-09-26,D01,DES005,LOC05,Exited
+EX00355,ARV00696,2022-07-06,2022-08-12,60,37,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2022-09-23,D08,DES089,LOC03,Exited
+EX00356,ARV00293,2022-07-08,2022-10-06,90,90,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Product MNC,Yes,Yes,2022-11-02,D01,DES011,LOC03,Exited
+EX00357,ARV00400,2022-07-11,2022-09-09,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,No,2022-10-12,D06,DES067,LOC01,Exited
+EX00358,ARV00664,2022-07-12,2022-08-21,60,40,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-10-03,D07,DES078,LOC04,Exited
+EX00359,ARV00369,2022-07-13,2022-08-25,60,43,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2022-10-09,D07,DES081,LOC04,Exited
+EX00360,ARV01186,2022-07-15,2022-09-13,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2022-10-18,D04,DES047,LOC03,Exited
+EX00361,ARV00972,2022-07-18,2022-09-16,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2022-10-27,D06,DES066,LOC05,Exited
+EX00362,ARV00269,2022-07-21,2022-09-19,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2022-10-31,D05,DES058,LOC01,Exited
+EX00363,ARV00817,2022-07-25,2022-09-23,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Product MNC,Yes,No,2022-11-06,D05,DES054,LOC03,Exited
+EX00364,ARV01045,2022-07-25,2022-09-23,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Funded Startup,Review Required,Yes,2022-11-03,D06,DES066,LOC05,Exited
+EX00365,ARV01077,2022-08-01,2022-08-31,60,30,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,No,2022-09-27,D01,DES006,LOC06,Exited
+EX00366,ARV00384,2022-08-05,2022-11-03,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2022-11-30,D07,DES082,LOC04,Exited
+EX00367,ARV00822,2022-08-05,2022-10-04,60,60,Voluntary,Better Compensation,Compensation,Yes,5.0,Direct Competitor,Yes,Yes,2022-11-12,D09,DES098,LOC03,Exited
+EX00368,ARV00329,2022-08-05,2022-08-26,90,21,Voluntary,Personal / Family Reasons,Personal,Yes,5.0,Career Break,Yes,Yes,2022-09-24,D07,DES083,LOC06,Exited
+EX00369,ARV00238,2022-08-05,2022-10-13,90,69,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Funded Startup,Yes,Yes,2022-11-21,D07,DES082,LOC01,Exited
+EX00370,ARV00816,2022-08-05,2022-10-03,60,59,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Funded Startup,Yes,Yes,2022-10-30,D06,DES067,LOC06,Exited
+EX00371,ARV00631,2022-08-08,2022-10-07,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Product MNC,Yes,Yes,2022-11-13,D07,DES079,LOC05,Exited
+EX00372,ARV01538,2022-08-10,2022-10-09,60,60,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2022-11-11,D01,DES004,LOC03,Exited
+EX00373,ARV01491,2022-08-11,2022-08-26,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-09-23,D01,DES008,LOC06,Exited
+EX00374,ARV01204,2022-08-16,2022-10-01,60,46,Voluntary,Onsite / Overseas Opportunity,Career,No,2.0,Overseas Employer,Review Required,Yes,2022-11-02,D01,DES005,LOC05,Exited
+EX00375,ARV01116,2022-08-16,2022-10-15,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,No,2022-11-09,D01,DES006,LOC01,Exited
+EX00376,ARV00768,2022-08-19,2022-09-27,60,39,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2022-11-01,D01,DES005,LOC05,Exited
+EX00377,ARV00438,2022-08-22,2022-10-11,60,50,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2022-11-17,D01,DES008,LOC04,Exited
+EX00378,ARV01128,2022-08-25,2022-10-23,60,59,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-11-23,D01,DES004,LOC03,Exited
+EX00379,ARV00346,2022-08-29,2022-10-22,60,54,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2022-11-16,D05,DES058,LOC03,Exited
+EX00380,ARV01092,2022-08-29,2022-10-28,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2022-11-27,D04,DES046,LOC04,Exited
+EX00381,ARV01399,2022-08-29,2022-10-28,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2022-12-09,D01,DES008,LOC01,Exited
+EX00382,ARV00748,2022-09-01,2022-10-04,60,33,Voluntary,Health Reasons,Personal,No,3.0,Career Break,Yes,Yes,2022-11-12,D01,DES010,LOC03,Exited
+EX00383,ARV00082,2022-09-01,2022-10-31,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2022-12-12,D08,DES092,LOC01,Exited
+EX00384,ARV01536,2022-09-02,2022-09-17,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-10-17,D02,DES019,LOC04,Exited
+EX00385,ARV00868,2022-09-02,2022-11-27,90,86,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,IT Services Company,Yes,Yes,2023-01-08,D03,DES039,LOC01,Exited
+EX00386,ARV00531,2022-09-02,2022-10-17,60,45,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Funded Startup,Review Required,Yes,2022-11-25,D06,DES069,LOC03,Exited
+EX00387,ARV00672,2022-09-05,2022-12-04,90,90,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2023-01-04,D01,DES011,LOC05,Exited
+EX00388,ARV01419,2022-09-06,2022-11-02,60,57,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-12-04,D05,DES055,LOC03,Exited
+EX00389,ARV01271,2022-09-07,2022-11-06,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-12-01,D01,DES006,LOC01,Exited
+EX00390,ARV01506,2022-09-07,2022-11-06,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-12-19,D02,DES019,LOC01,Exited
+EX00391,ARV01545,2022-09-07,2022-11-06,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Product MNC,Yes,Yes,2022-12-12,D01,DES004,LOC01,Exited
+EX00392,ARV00243,2022-09-12,2022-11-11,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2022-12-06,D09,DES105,LOC04,Exited
+EX00393,ARV01374,2022-09-12,2022-11-11,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2022-12-20,D02,DES022,LOC01,Exited
+EX00394,ARV00278,2022-09-14,2022-10-09,60,25,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Product MNC,Yes,No,2022-11-10,D01,DES008,LOC01,Exited
+EX00395,ARV00396,2022-09-14,2022-10-08,60,24,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,No,2022-11-05,D09,DES100,LOC01,Exited
+EX00396,ARV00885,2022-09-19,2022-12-18,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2023-01-23,D10,DES120,LOC02,Exited
+EX00397,ARV00301,2022-09-21,2022-10-28,60,37,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2022-12-10,D06,DES070,LOC01,Exited
+EX00398,ARV00149,2022-09-23,2022-12-07,90,75,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2023-01-05,D08,DES094,LOC01,Exited
+EX00399,ARV01103,2022-10-03,2022-12-02,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2023-01-01,D04,DES043,LOC01,Exited
+EX00400,ARV01425,2022-10-03,2022-12-02,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2023-01-13,D08,DES089,LOC01,Exited
+EX00401,ARV00962,2022-10-03,2022-12-02,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-12-31,D11,DES124,LOC05,Exited
+EX00402,ARV01430,2022-10-06,2022-11-14,60,39,Voluntary,Onsite / Overseas Opportunity,Career,No,,Overseas Employer,Yes,Yes,2022-12-14,D01,DES007,LOC02,Exited
+EX00403,ARV01132,2022-10-07,2022-12-06,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2023-01-10,D01,DES004,LOC02,Exited
+EX00404,ARV01222,2022-10-07,2022-11-06,60,30,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2022-12-02,D02,DES021,LOC03,Exited
+EX00405,ARV00097,2022-10-10,2023-01-08,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Direct Competitor,Yes,Yes,2023-02-06,D04,DES049,LOC01,Exited
+EX00406,ARV01264,2022-10-11,2022-12-01,60,51,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2023-01-04,D06,DES066,LOC02,Exited
+EX00407,ARV00653,2022-10-12,2022-11-17,60,36,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2022-12-31,D05,DES057,LOC06,Exited
+EX00408,ARV01566,2022-10-12,2022-12-11,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,No,2023-01-23,D02,DES019,LOC03,Exited
+EX00409,ARV00603,2022-10-13,2022-12-12,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2023-01-09,D03,DES029,LOC04,Exited
+EX00410,ARV01530,2022-10-14,2022-12-13,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Product MNC,Yes,Yes,2023-01-22,D06,DES066,LOC05,Exited
+EX00411,ARV01307,2022-10-14,2022-11-26,60,43,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2022-12-22,D02,DES022,LOC01,Exited
+EX00412,ARV01085,2022-10-17,2022-12-16,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-01-28,D03,DES033,LOC02,Exited
+EX00413,ARV01196,2022-10-17,2022-11-20,60,34,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2022-12-29,D06,DES066,LOC05,Exited
+EX00414,ARV01219,2022-10-17,2022-11-26,60,40,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,No,2022-12-26,D06,DES067,LOC05,Exited
+EX00415,ARV01543,2022-10-18,2022-12-17,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2023-01-13,D02,DES019,LOC02,Exited
+EX00416,ARV00353,2022-10-21,2023-01-19,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,No,2023-02-19,D01,DES012,LOC05,Exited
+EX00417,ARV01079,2022-10-25,2022-11-22,60,28,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,No,2022-12-21,D04,DES044,LOC01,Exited
+EX00418,ARV01499,2022-10-28,2022-11-12,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2022-12-09,D01,DES004,LOC01,Exited
+EX00419,ARV00206,2022-11-01,2022-12-01,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2023-01-11,D09,DES100,LOC05,Exited
+EX00420,ARV00489,2022-11-02,2023-01-01,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-02-12,D02,DES021,LOC04,Exited
+EX00421,ARV01317,2022-11-03,2022-12-12,60,39,Voluntary,Relocation / Moving Cities,Personal,No,,Global Capability Center (GCC),Yes,No,2023-01-16,D03,DES030,LOC04,Exited
+EX00422,ARV00841,2022-11-03,2022-12-18,60,45,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,No,2023-01-17,D01,DES006,LOC04,Exited
+EX00423,ARV01039,2022-11-07,2023-01-06,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2023-02-07,D12,DES133,LOC03,Exited
+EX00424,ARV00601,2022-11-07,2023-01-03,90,57,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2023-02-11,D05,DES062,LOC03,Exited
+EX00425,ARV00524,2022-11-08,2023-01-07,60,60,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Product MNC,Review Required,Yes,2023-02-19,D01,DES008,LOC01,Exited
+EX00426,ARV00828,2022-11-18,2022-12-23,60,35,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,No,2023-01-20,D10,DES114,LOC04,Exited
+EX00427,ARV00472,2022-11-21,2023-02-03,90,74,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2023-02-28,D10,DES121,LOC06,Exited
+EX00428,ARV01197,2022-11-21,2022-12-31,90,40,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2023-02-05,D07,DES083,LOC04,Exited
+EX00429,ARV01027,2022-11-23,2023-01-22,60,60,Voluntary,Health Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2023-02-22,D01,DES005,LOC02,Exited
+EX00430,ARV01043,2022-11-25,2023-01-24,60,60,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2023-02-20,D01,DES008,LOC05,Exited
+EX00431,ARV00984,2022-11-28,2023-01-05,60,38,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2023-02-08,D01,DES009,LOC04,Exited
+EX00432,ARV00425,2022-12-05,2023-02-03,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,No,2023-03-12,D09,DES104,LOC05,Exited
+EX00433,ARV01479,2022-12-05,2023-02-03,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Direct Competitor,Yes,Yes,2023-03-07,D01,DES005,LOC01,Exited
+EX00434,ARV00155,2022-12-06,2023-02-01,60,57,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2023-03-04,D01,DES008,LOC05,Exited
+EX00435,ARV01594,2022-12-07,2023-01-21,60,45,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2023-03-02,D04,DES045,LOC02,Exited
+EX00436,ARV00963,2022-12-09,2023-02-07,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2023-03-10,D02,DES021,LOC03,Exited
+EX00437,ARV00546,2022-12-12,2023-01-22,60,41,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2023-03-07,D01,DES008,LOC01,Exited
+EX00438,ARV01397,2022-12-14,2023-01-17,60,34,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2023-02-11,D03,DES030,LOC01,Exited
+EX00439,ARV01471,2022-12-14,2023-03-14,90,90,Voluntary,Started Own Venture,Career,No,,Own Venture,Yes,Yes,2023-04-19,D08,DES094,LOC03,Exited
+EX00440,ARV00370,2022-12-15,2023-01-23,60,39,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2023-02-20,D01,DES009,LOC02,Exited
+EX00441,ARV01368,2022-12-16,2023-01-29,60,44,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,No,2023-02-25,D01,DES005,LOC02,Exited
+EX00442,ARV01057,2022-12-19,2023-02-17,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2023-03-27,D01,DES007,LOC01,Exited
+EX00443,ARV01235,2022-12-19,2023-02-17,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2023-03-30,D03,DES029,LOC01,Exited
+EX00444,ARV00020,2022-12-22,2023-02-09,90,49,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Direct Competitor,Yes,No,2023-03-14,D05,DES063,LOC02,Exited
+EX00445,ARV01363,2022-12-22,2023-03-11,90,79,Voluntary,Manager / Team Issues,Work Environment,No,,Product MNC,Yes,Yes,2023-04-09,D04,DES049,LOC02,Exited
+EX00446,ARV00281,2022-12-23,2023-01-24,60,32,Voluntary,Career Growth / Promotion,Career,No,2.0,Product MNC,Review Required,Yes,2023-02-22,D05,DES057,LOC03,Exited
+EX00447,ARV00314,2022-12-26,2023-02-24,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Product MNC,Yes,Yes,2023-04-08,D01,DES008,LOC02,Exited
+EX00448,ARV01119,2022-12-26,2023-02-24,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2023-04-01,D09,DES105,LOC05,Exited
+EX00449,ARV01416,2022-12-26,2023-02-08,60,44,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2023-03-13,D07,DES080,LOC01,Exited
+EX00450,ARV01544,2022-12-27,2023-02-25,60,60,Voluntary,Career Growth / Promotion,Career,No,,Product MNC,Yes,Yes,2023-03-25,D01,DES004,LOC01,Exited
+EX00451,ARV01559,2022-12-28,2023-02-26,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2023-03-24,D06,DES066,LOC05,Exited
+EX00452,ARV01554,2022-12-29,2023-02-27,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2023-04-09,D01,DES004,LOC02,Exited
+EX00453,ARV01478,2023-01-03,2023-03-04,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Funded Startup,Yes,Yes,2023-04-06,D01,DES005,LOC03,Exited
+EX00454,ARV00848,2023-01-03,2023-02-02,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2023-03-19,D01,DES007,LOC01,Exited
+EX00455,ARV01468,2023-01-03,2023-02-09,60,37,Voluntary,Relocation / Moving Cities,Personal,No,,Product MNC,Yes,Yes,2023-03-09,D03,DES032,LOC02,Exited
+EX00456,ARV00134,2023-01-03,2023-04-03,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,No,2023-05-06,D01,DES013,LOC01,Exited
+EX00457,ARV00450,2023-01-06,2023-02-19,60,44,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2023-03-18,D06,DES070,LOC03,Exited
+EX00458,ARV00434,2023-01-09,2023-02-08,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2023-03-06,D01,DES011,LOC01,Exited
+EX00459,ARV00647,2023-01-11,2023-02-28,60,48,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Product MNC,Yes,Yes,2023-04-07,D09,DES103,LOC04,Exited
+EX00460,ARV00222,2023-01-11,2023-01-11,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2023-02-05,D01,DES007,LOC01,Exited
+EX00461,ARV01503,2023-01-12,2023-03-13,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2023-04-14,D03,DES028,LOC06,Exited
+EX00462,ARV01093,2023-01-13,2023-03-14,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2023-04-24,D04,DES047,LOC05,Exited
+EX00463,ARV01510,2023-01-18,2023-03-19,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,IT Services Company,Yes,Yes,2023-04-19,D01,DES004,LOC03,Exited
+EX00464,ARV00697,2023-01-19,2023-03-04,60,44,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2023-04-08,D08,DES089,LOC03,Exited
+EX00465,ARV00350,2023-01-19,2023-02-18,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2023-03-16,D01,DES013,LOC01,Exited
+EX00466,ARV01655,2023-01-22,2023-02-06,90,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2023-03-16,D12,DES135,LOC02,Exited
+EX00467,ARV01322,2023-01-24,2023-02-23,60,30,Voluntary,Health Reasons,Personal,No,,Career Break,Yes,Yes,2023-03-31,D01,DES009,LOC01,Exited
+EX00468,ARV00906,2023-01-26,2023-02-25,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2023-03-23,D08,DES093,LOC02,Exited
+EX00469,ARV01692,2023-02-03,2023-03-20,90,45,Voluntary,Manager / Team Issues,Work Environment,No,,Product MNC,Yes,Yes,2023-04-20,D09,DES106,LOC01,Exited
+EX00470,ARV00437,2023-02-03,2023-05-04,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-05-30,D07,DES082,LOC01,Exited
+EX00471,ARV01398,2023-02-06,2023-04-07,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2023-05-07,D06,DES066,LOC02,Exited
+EX00472,ARV00456,2023-02-10,2023-03-31,90,49,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Funded Startup,Yes,Yes,2023-05-10,D03,DES037,LOC05,Exited
+EX00473,ARV01162,2023-02-13,2023-04-14,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2023-05-12,D01,DES004,LOC01,Exited
+EX00474,ARV01612,2023-02-15,2023-04-16,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,Yes,2023-05-11,D09,DES103,LOC01,Exited
+EX00475,ARV01462,2023-02-17,2023-04-18,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Not Disclosed,Yes,Yes,2023-05-18,D06,DES068,LOC03,Exited
+EX00476,ARV01044,2023-02-20,2023-04-21,60,60,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2023-06-04,D01,DES007,LOC03,Exited
+EX00477,ARV01551,2023-02-22,2023-04-23,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Funded Startup,Yes,No,2023-05-31,D06,DES066,LOC05,Exited
+EX00478,ARV01169,2023-02-24,2023-04-10,60,45,Voluntary,Better Compensation,Compensation,Yes,4.0,Direct Competitor,Yes,Yes,2023-05-06,D01,DES004,LOC06,Exited
+EX00479,ARV00818,2023-02-27,2023-04-28,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2023-05-25,D01,DES004,LOC01,Exited
+EX00480,ARV01634,2023-02-27,2023-03-14,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2023-04-26,D05,DES058,LOC05,Exited
+EX00481,ARV01383,2023-02-27,2023-04-28,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,Yes,2023-06-01,D01,DES004,LOC05,Exited
+EX00482,ARV01071,2023-03-02,2023-05-31,90,90,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Product MNC,Yes,Yes,2023-07-09,D06,DES071,LOC05,Exited
+EX00483,ARV01628,2023-03-05,2023-03-20,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2023-04-29,D04,DES046,LOC02,Exited
+EX00484,ARV00583,2023-03-06,2023-04-05,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2023-05-09,D01,DES005,LOC01,Exited
+EX00485,ARV01168,2023-03-06,2023-05-05,60,60,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2023-06-02,D01,DES004,LOC03,Exited
+EX00486,ARV00810,2023-03-13,2023-05-12,60,60,Voluntary,Career Growth / Promotion,Career,No,1.0,Product MNC,Review Required,Yes,2023-06-18,D01,DES007,LOC05,Exited
+EX00487,ARV00068,2023-03-16,2023-06-14,90,90,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2023-07-11,D01,DES012,LOC04,Exited
+EX00488,ARV01701,2023-03-20,2023-05-19,60,60,Voluntary,Better Compensation,Compensation,No,,Funded Startup,Yes,Yes,2023-06-24,D07,DES081,LOC03,Exited
+EX00489,ARV00536,2023-03-20,2023-06-18,90,90,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2023-07-30,D06,DES072,LOC05,Exited
+EX00490,ARV01406,2023-03-20,2023-05-19,60,60,Voluntary,Better Compensation,Compensation,No,,Funded Startup,Yes,Yes,2023-06-16,D01,DES007,LOC01,Exited
+EX00491,ARV01542,2023-03-23,2023-05-22,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2023-06-24,D01,DES004,LOC03,Exited
+EX00492,ARV01532,2023-03-24,2023-03-24,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,,Not Applicable,No,No,2023-04-19,D01,DES004,LOC05,Exited
+EX00493,ARV00414,2023-03-25,2023-04-24,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2023-05-26,D03,DES032,LOC03,Exited
+EX00494,ARV01659,2023-03-27,2023-06-07,90,72,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2023-07-03,D07,DES084,LOC02,Exited
+EX00495,ARV00510,2023-03-27,2023-05-26,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,IT Services Company,Yes,Yes,2023-07-06,D10,DES114,LOC02,Exited
+EX00496,ARV01474,2023-04-03,2023-06-02,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-07-06,D06,DES067,LOC01,Exited
+EX00497,ARV00656,2023-04-03,2023-07-02,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,Direct Competitor,Yes,Yes,2023-08-07,D07,DES084,LOC04,Exited
+EX00498,ARV01097,2023-04-03,2023-06-02,60,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,No,2023-07-17,D06,DES066,LOC05,Exited
+EX00499,ARV00881,2023-04-06,2023-05-15,90,39,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2023-06-28,D01,DES013,LOC02,Exited
+EX00500,ARV01459,2023-04-11,2023-06-10,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Not Disclosed,Yes,Yes,2023-07-21,D01,DES005,LOC05,Exited
+EX00501,ARV00080,2023-04-16,2023-04-16,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,1.0,Not Applicable,No,No,2023-05-30,D10,DES118,LOC01,Exited
+EX00502,ARV01098,2023-04-20,2023-04-20,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2023-05-31,D02,DES021,LOC02,Exited
+EX00503,ARV01101,2023-04-20,2023-05-27,60,37,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-07-11,D06,DES066,LOC02,Exited
+EX00504,ARV00452,2023-04-21,2023-07-20,90,90,Voluntary,Better Compensation,Compensation,Yes,5.0,Funded Startup,Yes,Yes,2023-08-27,D06,DES073,LOC03,Exited
+EX00505,ARV00766,2023-04-21,2023-06-20,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Funded Startup,Yes,Yes,2023-08-04,D01,DES008,LOC01,Exited
+EX00506,ARV00767,2023-04-24,2023-06-23,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2023-08-06,D05,DES053,LOC02,Exited
+EX00507,ARV00067,2023-04-25,2023-04-25,90,0,Involuntary,Absconding,Conduct,No,1.0,Not Applicable,No,No,2023-05-28,D06,DES072,LOC05,Exited
+EX00508,ARV01131,2023-04-28,2023-06-27,60,60,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Global Capability Center (GCC),Review Required,Yes,2023-08-01,D03,DES028,LOC03,Exited
+EX00509,ARV00225,2023-04-30,2023-04-30,90,0,Involuntary,Absconding,Conduct,No,1.0,Not Applicable,No,No,2023-06-10,D01,DES011,LOC04,Exited
+EX00510,ARV01523,2023-05-02,2023-07-01,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,No,2023-08-08,D02,DES019,LOC05,Exited
+EX00511,ARV00019,2023-05-02,2023-07-31,90,90,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Not Disclosed,Yes,Yes,2023-09-05,D01,DES013,LOC06,Exited
+EX00512,ARV01717,2023-05-08,2023-07-07,60,60,Voluntary,Career Growth / Promotion,Career,No,,Product MNC,Yes,Yes,2023-08-21,D03,DES029,LOC04,Exited
+EX00513,ARV00802,2023-05-09,2023-06-25,60,47,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2023-08-07,D01,DES005,LOC02,Exited
+EX00514,ARV01236,2023-05-11,2023-06-17,60,37,Voluntary,Better Compensation,Compensation,No,2.0,Global Capability Center (GCC),Review Required,No,2023-07-31,D02,DES023,LOC04,Exited
+EX00515,ARV00239,2023-05-11,2023-08-09,90,90,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2023-09-06,D07,DES082,LOC02,Exited
+EX00516,ARV00323,2023-05-15,2023-06-22,60,38,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-07-17,D10,DES116,LOC03,Exited
+EX00517,ARV01100,2023-05-18,2023-06-25,60,38,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2023-07-23,D01,DES005,LOC02,Exited
+EX00518,ARV00479,2023-05-18,2023-07-17,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2023-08-31,D02,DES020,LOC03,Exited
+EX00519,ARV01667,2023-05-22,2023-08-20,90,90,Voluntary,Relocation / Moving Cities,Personal,No,,IT Services Company,Yes,Yes,2023-09-22,D03,DES037,LOC02,Exited
+EX00520,ARV01320,2023-06-05,2023-07-14,60,39,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,Yes,2023-08-13,D06,DES067,LOC04,Exited
+EX00521,ARV00405,2023-06-07,2023-07-29,60,52,Voluntary,Manager / Team Issues,Work Environment,Yes,5.0,Global Capability Center (GCC),Yes,No,2023-09-08,D01,DES008,LOC02,Exited
+EX00522,ARV00879,2023-06-09,2023-07-10,60,31,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-08-06,D01,DES006,LOC01,Exited
+EX00523,ARV01729,2023-06-12,2023-08-11,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,IT Services Company,Yes,Yes,2023-09-05,D01,DES004,LOC05,Exited
+EX00524,ARV01220,2023-06-13,2023-09-11,90,90,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2023-10-15,D02,DES024,LOC04,Exited
+EX00525,ARV00152,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-25,D06,DES072,LOC06,Exited
+EX00526,ARV01674,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,,Not Applicable,Yes,No,2023-08-08,D08,DES094,LOC06,Exited
+EX00527,ARV00539,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-08,D01,DES011,LOC01,Exited
+EX00528,ARV00110,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,1.0,Not Applicable,Review Required,No,2023-08-14,D07,DES080,LOC01,Exited
+EX00529,ARV00096,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-12,D04,DES049,LOC02,Exited
+EX00530,ARV01469,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-12,D04,DES042,LOC06,Exited
+EX00531,ARV01680,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,,Not Applicable,Yes,No,2023-08-08,D01,DES007,LOC01,Exited
+EX00532,ARV00125,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-02,D02,DES024,LOC04,Exited
+EX00533,ARV01444,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-10,D01,DES005,LOC02,Exited
+EX00534,ARV01472,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-06,D08,DES090,LOC01,Exited
+EX00535,ARV01447,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-02,D01,DES005,LOC04,Exited
+EX00536,ARV00640,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-07-26,D02,DES021,LOC01,Exited
+EX00537,ARV01187,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-31,D07,DES080,LOC05,Exited
+EX00538,ARV00783,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-07-30,D02,DES020,LOC02,Exited
+EX00539,ARV00025,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-10,D07,DES080,LOC04,Exited
+EX00540,ARV01577,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-04,D06,DES070,LOC03,Exited
+EX00541,ARV01598,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,,Not Applicable,Yes,No,2023-07-25,D06,DES067,LOC01,Exited
+EX00542,ARV01153,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-11,D01,DES004,LOC02,Exited
+EX00543,ARV01258,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-11,D01,DES013,LOC02,Exited
+EX00544,ARV01267,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-12,D08,DES094,LOC02,Exited
+EX00545,ARV01460,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-02,D06,DES066,LOC05,Exited
+EX00546,ARV00481,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-11,D01,DES009,LOC01,Exited
+EX00547,ARV01541,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-31,D01,DES004,LOC01,Exited
+EX00548,ARV00637,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-02,D01,DES007,LOC01,Exited
+EX00549,ARV00733,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-06,D02,DES026,LOC03,Exited
+EX00550,ARV00321,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-07-30,D06,DES069,LOC01,Exited
+EX00551,ARV01361,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-06,D01,DES011,LOC06,Exited
+EX00552,ARV01396,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-07-31,D01,DES015,LOC01,Exited
+EX00553,ARV01240,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-11,D04,DES041,LOC03,Exited
+EX00554,ARV00327,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-30,D03,DES035,LOC03,Exited
+EX00555,ARV00993,2023-06-14,2023-07-28,60,44,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2023-08-27,D09,DES099,LOC02,Exited
+EX00556,ARV01549,2023-06-14,2023-07-26,60,42,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2023-08-20,D01,DES004,LOC03,Exited
+EX00557,ARV01763,2023-06-14,2023-06-29,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2023-08-03,D03,DES029,LOC02,Exited
+EX00558,ARV00933,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-12,D06,DES066,LOC02,Exited
+EX00559,ARV00376,2023-06-14,2023-06-30,90,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-11,D01,DES012,LOC01,Exited
+EX00560,ARV01214,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-10,D06,DES068,LOC01,Exited
+EX00561,ARV00247,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-08,D01,DES007,LOC03,Exited
+EX00562,ARV01453,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-28,D07,DES078,LOC02,Exited
+EX00563,ARV01501,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-10,D02,DES019,LOC01,Exited
+EX00564,ARV01524,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-28,D01,DES004,LOC02,Exited
+EX00565,ARV01389,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-28,D01,DES010,LOC05,Exited
+EX00566,ARV00981,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-31,D01,DES005,LOC01,Exited
+EX00567,ARV01158,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-28,D01,DES004,LOC05,Exited
+EX00568,ARV00058,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-25,D02,DES022,LOC01,Exited
+EX00569,ARV00386,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-13,D02,DES023,LOC02,Exited
+EX00570,ARV00240,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-08-05,D02,DES023,LOC01,Exited
+EX00571,ARV00422,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,3.0,Not Applicable,Yes,No,2023-07-25,D08,DES089,LOC01,Exited
+EX00572,ARV00258,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-07-25,D07,DES078,LOC06,Exited
+EX00573,ARV01324,2023-06-14,2023-06-30,60,16,Involuntary,Restructuring / Role Redundancy,Business Decision,No,2.0,Not Applicable,Review Required,No,2023-08-12,D07,DES078,LOC01,Exited
+EX00574,ARV00779,2023-06-19,2023-08-15,60,57,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2023-09-22,D06,DES066,LOC02,Exited
+EX00575,ARV00891,2023-06-19,2023-07-15,90,26,Voluntary,Better Compensation,Compensation,No,2.0,Funded Startup,Review Required,Yes,2023-08-15,D02,DES024,LOC06,Exited
+EX00576,ARV01650,2023-06-20,2023-09-18,90,90,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2023-10-21,D07,DES082,LOC04,Exited
+EX00577,ARV00371,2023-06-20,2023-09-18,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2023-10-28,D01,DES012,LOC02,Exited
+EX00578,ARV01051,2023-06-26,2023-08-25,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2023-10-02,D06,DES066,LOC05,Exited
+EX00579,ARV00797,2023-06-26,2023-09-24,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2023-10-26,D02,DES026,LOC01,Exited
+EX00580,ARV00628,2023-06-26,2023-08-25,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2023-09-22,D06,DES068,LOC01,Exited
+EX00581,ARV01234,2023-06-27,2023-08-26,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Direct Competitor,Review Required,No,2023-10-07,D04,DES044,LOC03,Exited
+EX00582,ARV00749,2023-07-04,2023-09-11,90,69,Voluntary,Career Growth / Promotion,Career,No,2.0,Funded Startup,Review Required,Yes,2023-10-11,D01,DES011,LOC01,Exited
+EX00583,ARV00629,2023-07-05,2023-09-03,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2023-10-17,D06,DES067,LOC05,Exited
+EX00584,ARV00787,2023-07-06,2023-09-04,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,5.0,Product MNC,Yes,Yes,2023-10-13,D02,DES023,LOC05,Exited
+EX00585,ARV01690,2023-07-09,2023-07-24,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2023-08-22,D02,DES023,LOC01,Exited
+EX00586,ARV01338,2023-07-10,2023-08-21,60,42,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,Yes,2023-10-01,D11,DES124,LOC06,Exited
+EX00587,ARV01697,2023-07-17,2023-08-26,60,40,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Direct Competitor,Yes,Yes,2023-10-05,D06,DES066,LOC01,Exited
+EX00588,ARV01476,2023-07-19,2023-09-02,60,45,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Funded Startup,Yes,Yes,2023-10-17,D06,DES066,LOC01,Exited
+EX00589,ARV01463,2023-07-21,2023-09-19,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2023-10-21,D08,DES089,LOC02,Exited
+EX00590,ARV01111,2023-07-24,2023-09-22,60,60,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,No,2023-11-01,D06,DES066,LOC05,Exited
+EX00591,ARV01129,2023-07-26,2023-07-26,60,0,Involuntary,Absconding,Conduct,No,4.0,Not Applicable,No,No,2023-09-04,D01,DES004,LOC06,Exited
+EX00592,ARV01449,2023-07-26,2023-07-26,90,0,Involuntary,Absconding,Conduct,No,3.0,Not Applicable,No,No,2023-09-07,D06,DES071,LOC01,Exited
+EX00593,ARV01745,2023-07-28,2023-09-01,60,35,Voluntary,Relocation / Moving Cities,Personal,No,,Product MNC,Yes,Yes,2023-10-09,D10,DES115,LOC01,Exited
+EX00594,ARV01590,2023-08-02,2023-10-01,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2023-11-14,D06,DES066,LOC03,Exited
+EX00595,ARV00874,2023-08-07,2023-10-06,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Direct Competitor,Yes,Yes,2023-11-09,D01,DES004,LOC06,Exited
+EX00596,ARV01734,2023-08-09,2023-09-29,60,51,Voluntary,Health Reasons,Personal,No,,Not Disclosed,Yes,Yes,2023-10-30,D01,DES010,LOC01,Exited
+EX00597,ARV01297,2023-08-09,2023-10-08,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Funded Startup,Yes,No,2023-11-02,D06,DES067,LOC05,Exited
+EX00598,ARV01546,2023-08-10,2023-09-07,60,28,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,No,2023-10-09,D02,DES019,LOC01,Exited
+EX00599,ARV00478,2023-08-21,2023-10-20,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,IT Services Company,Yes,Yes,2023-11-26,D01,DES005,LOC02,Exited
+EX00600,ARV00585,2023-08-22,2023-10-21,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,Yes,2023-11-22,D01,DES007,LOC02,Exited
+EX00601,ARV01494,2023-09-04,2023-11-03,60,60,Voluntary,Manager / Team Issues,Work Environment,No,2.0,IT Services Company,Review Required,Yes,2023-12-11,D01,DES008,LOC01,Exited
+EX00602,ARV00560,2023-09-04,2023-11-03,60,60,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,No,2023-12-16,D03,DES030,LOC01,Exited
+EX00603,ARV01279,2023-09-04,2023-10-07,90,33,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Direct Competitor,Yes,Yes,2023-11-13,D06,DES071,LOC01,Exited
+EX00604,ARV01631,2023-09-05,2023-11-04,60,60,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,Yes,2023-12-12,D06,DES067,LOC02,Exited
+EX00605,ARV01160,2023-09-06,2023-10-06,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2023-11-15,D01,DES004,LOC01,Exited
+EX00606,ARV01242,2023-09-06,2023-11-05,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2023-12-12,D01,DES006,LOC02,Exited
+EX00607,ARV00918,2023-09-07,2023-10-19,60,42,Voluntary,Personal / Family Reasons,Personal,Yes,5.0,Career Break,Yes,Yes,2023-11-19,D06,DES066,LOC01,Exited
+EX00608,ARV01629,2023-09-07,2023-10-24,60,47,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,Yes,2023-11-25,D06,DES066,LOC01,Exited
+EX00609,ARV01497,2023-09-13,2023-10-30,60,47,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2023-12-11,D02,DES019,LOC05,Exited
+EX00610,ARV01402,2023-09-14,2023-11-08,60,55,Voluntary,Career Growth / Promotion,Career,No,3.0,Not Disclosed,Yes,No,2023-12-20,D01,DES008,LOC01,Exited
+EX00611,ARV00676,2023-09-18,2023-11-17,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Product MNC,Review Required,No,2023-12-19,D10,DES115,LOC06,Exited
+EX00612,ARV01149,2023-09-18,2023-10-18,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2023-11-29,D01,DES004,LOC05,Exited
+EX00613,ARV01421,2023-09-21,2023-11-20,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Funded Startup,Yes,Yes,2023-12-27,D01,DES004,LOC03,Exited
+EX00614,ARV00181,2023-09-22,2023-12-21,90,90,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2024-02-04,D07,DES083,LOC06,Exited
+EX00615,ARV01557,2023-09-26,2023-11-25,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2024-01-01,D01,DES004,LOC03,Exited
+EX00616,ARV00221,2023-10-04,2023-10-04,60,0,Involuntary,Absconding,Conduct,No,2.0,Not Applicable,No,No,2023-11-09,D01,DES008,LOC03,Exited
+EX00617,ARV01592,2023-10-09,2023-12-08,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,No,2024-01-13,D06,DES069,LOC05,Exited
+EX00618,ARV01564,2023-10-13,2023-12-12,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-01-06,D05,DES053,LOC03,Exited
+EX00619,ARV01308,2023-10-13,2023-12-12,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2024-01-23,D05,DES056,LOC06,Exited
+EX00620,ARV00236,2023-10-16,2023-11-16,90,31,Voluntary,Manager / Team Issues,Work Environment,Yes,5.0,Product MNC,Yes,Yes,2023-12-13,D03,DES035,LOC01,Exited
+EX00621,ARV01401,2023-10-16,2023-11-24,60,39,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2024-01-08,D01,DES009,LOC02,Exited
+EX00622,ARV00890,2023-10-23,2023-12-22,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-01-28,D05,DES053,LOC01,Exited
+EX00623,ARV01280,2023-10-23,2023-12-04,90,42,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-01-15,D06,DES071,LOC03,Exited
+EX00624,ARV01413,2023-10-23,2023-12-22,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-02-04,D02,DES019,LOC02,Exited
+EX00625,ARV01473,2023-10-25,2023-11-17,60,23,Voluntary,Manager / Team Issues,Work Environment,No,2.0,IT Services Company,Review Required,No,2023-12-13,D03,DES033,LOC01,Exited
+EX00626,ARV00930,2023-10-27,2023-11-26,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2023-12-24,D01,DES004,LOC03,Exited
+EX00627,ARV00057,2023-10-30,2024-01-28,90,90,Voluntary,Health Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2024-03-04,D03,DES037,LOC05,Exited
+EX00628,ARV01275,2023-10-30,2023-12-29,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2024-02-12,D01,DES006,LOC03,Exited
+EX00629,ARV00600,2023-11-06,2024-01-05,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-01-30,D03,DES033,LOC01,Exited
+EX00630,ARV00709,2023-11-06,2023-12-02,60,26,Voluntary,Career Growth / Promotion,Career,No,2.0,Product MNC,Review Required,Yes,2024-01-16,D01,DES006,LOC02,Exited
+EX00631,ARV00599,2023-11-07,2024-01-06,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,5.0,Not Disclosed,Yes,No,2024-02-14,D06,DES067,LOC01,Exited
+EX00632,ARV01759,2023-11-09,2023-12-07,60,28,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Product MNC,Yes,Yes,2024-01-11,D05,DES054,LOC03,Exited
+EX00633,ARV00960,2023-11-09,2024-01-08,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Funded Startup,Yes,Yes,2024-02-22,D08,DES089,LOC03,Exited
+EX00634,ARV01213,2023-11-14,2023-12-20,60,36,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Funded Startup,Review Required,Yes,2024-01-15,D01,DES010,LOC01,Exited
+EX00635,ARV00700,2023-11-15,2024-01-14,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Product MNC,Yes,Yes,2024-02-20,D01,DES007,LOC05,Exited
+EX00636,ARV01715,2023-11-16,2024-01-15,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,No,2024-02-14,D09,DES100,LOC06,Exited
+EX00637,ARV01770,2023-11-17,2023-12-02,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2024-01-07,D10,DES116,LOC03,Exited
+EX00638,ARV01288,2023-11-20,2024-02-18,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2024-04-03,D10,DES118,LOC02,Exited
+EX00639,ARV01521,2023-11-20,2024-01-19,60,60,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,No,2024-02-21,D02,DES019,LOC04,Exited
+EX00640,ARV01585,2023-11-22,2024-01-21,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Not Disclosed,Yes,Yes,2024-02-18,D01,DES009,LOC05,Exited
+EX00641,ARV00298,2023-11-23,2024-01-30,90,68,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2024-02-26,D02,DES024,LOC05,Exited
+EX00642,ARV01589,2023-11-24,2023-11-24,60,0,Involuntary,Absconding,Conduct,No,2.0,Not Applicable,No,No,2023-12-22,D08,DES088,LOC02,Exited
+EX00643,ARV00550,2023-11-27,2024-01-26,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,5.0,Funded Startup,Yes,Yes,2024-03-01,D06,DES069,LOC01,Exited
+EX00644,ARV01133,2023-11-27,2023-12-31,60,34,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2024-02-12,D03,DES028,LOC01,Exited
+EX00645,ARV01746,2023-11-28,2024-01-27,60,60,Voluntary,Career Growth / Promotion,Career,No,,Direct Competitor,Yes,Yes,2024-02-27,D01,DES005,LOC02,Exited
+EX00646,ARV00710,2023-12-04,2024-02-02,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Funded Startup,Yes,Yes,2024-02-27,D01,DES004,LOC01,Exited
+EX00647,ARV01748,2023-12-04,2024-02-02,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,,Overseas Employer,Yes,Yes,2024-03-12,D01,DES005,LOC01,Exited
+EX00648,ARV00446,2023-12-07,2024-03-06,90,90,Voluntary,Better Compensation,Compensation,No,2.0,Direct Competitor,Review Required,Yes,2024-04-20,D09,DES106,LOC02,Exited
+EX00649,ARV00639,2023-12-12,2024-02-10,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2024-03-17,D01,DES005,LOC02,Exited
+EX00650,ARV00253,2023-12-15,2024-02-13,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,Yes,2024-03-29,D05,DES054,LOC02,Exited
+EX00651,ARV00212,2023-12-15,2023-12-15,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,4.0,Not Applicable,No,No,2024-01-18,D02,DES022,LOC02,Exited
+EX00652,ARV01333,2023-12-15,2024-03-14,90,90,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,No,2024-04-16,D02,DES025,LOC03,Exited
+EX00653,ARV01632,2023-12-16,2023-12-16,60,0,Involuntary,Absconding,Conduct,No,,Not Applicable,No,No,2024-01-27,D06,DES070,LOC01,Exited
+EX00654,ARV01369,2023-12-18,2024-03-17,90,90,Voluntary,Personal / Family Reasons,Personal,No,1.0,Career Break,Review Required,No,2024-05-01,D01,DES012,LOC03,Exited
+EX00655,ARV01414,2023-12-18,2024-03-17,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Product MNC,Yes,Yes,2024-04-25,D10,DES118,LOC03,Exited
+EX00656,ARV01482,2023-12-26,2024-02-12,60,48,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-03-21,D01,DES006,LOC01,Exited
+EX00657,ARV00197,2023-12-28,2024-02-08,90,42,Voluntary,Started Own Venture,Career,Yes,4.0,Own Venture,Yes,Yes,2024-03-05,D07,DES083,LOC04,Exited
+EX00658,ARV01456,2023-12-29,2024-03-28,90,90,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2024-04-29,D01,DES011,LOC01,Exited
+EX00659,ARV00789,2023-12-29,2024-01-28,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2024-03-01,D04,DES045,LOC02,Exited
+EX00660,ARV01087,2023-12-30,2023-12-30,60,0,Involuntary,Absconding,Conduct,No,3.0,Not Applicable,No,No,2024-02-11,D01,DES010,LOC01,Exited
+EX00661,ARV01441,2024-01-02,2024-02-22,60,51,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,No,2024-04-07,D12,DES133,LOC01,Exited
+EX00662,ARV00146,2024-01-03,2024-03-03,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,IT Services Company,Review Required,No,2024-04-16,D10,DES116,LOC05,Exited
+EX00663,ARV00657,2024-01-08,2024-03-08,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2024-04-08,D06,DES070,LOC04,Exited
+EX00664,ARV01420,2024-01-10,2024-02-04,60,25,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,Yes,2024-03-02,D06,DES068,LOC05,Exited
+EX00665,ARV01727,2024-01-11,2024-03-11,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,Yes,2024-04-18,D03,DES032,LOC06,Exited
+EX00666,ARV00929,2024-01-24,2024-03-24,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2024-04-28,D01,DES004,LOC03,Exited
+EX00667,ARV00975,2024-01-29,2024-03-29,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2024-04-24,D06,DES066,LOC03,Exited
+EX00668,ARV01781,2024-02-01,2024-02-27,60,26,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Product MNC,Yes,No,2024-04-10,D06,DES069,LOC05,Exited
+EX00669,ARV01525,2024-02-05,2024-03-27,60,51,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2024-04-27,D01,DES004,LOC04,Exited
+EX00670,ARV01743,2024-02-08,2024-02-08,60,0,Involuntary,Absconding,Conduct,No,,Not Applicable,No,No,2024-03-15,D06,DES066,LOC05,Exited
+EX00671,ARV00951,2024-02-09,2024-03-10,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2024-04-10,D08,DES094,LOC01,Exited
+EX00672,ARV01301,2024-02-11,2024-03-12,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2024-04-15,D06,DES068,LOC01,Exited
+EX00673,ARV00034,2024-02-12,2024-04-03,90,51,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Not Disclosed,Yes,Yes,2024-05-06,D06,DES072,LOC05,Exited
+EX00674,ARV00310,2024-02-16,2024-05-16,90,90,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,No,2024-06-25,D06,DES071,LOC03,Exited
+EX00675,ARV00720,2024-02-19,2024-04-01,60,42,Voluntary,Career Growth / Promotion,Career,Yes,5.0,IT Services Company,Yes,Yes,2024-05-14,D02,DES022,LOC04,Exited
+EX00676,ARV01434,2024-02-19,2024-04-19,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-05-25,D06,DES069,LOC01,Exited
+EX00677,ARV00142,2024-02-19,2024-05-19,90,90,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-06-14,D09,DES106,LOC01,Exited
+EX00678,ARV01353,2024-02-20,2024-05-20,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-07-01,D08,DES095,LOC01,Exited
+EX00679,ARV01433,2024-02-20,2024-04-20,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2024-05-26,D03,DES033,LOC01,Exited
+EX00680,ARV01291,2024-02-22,2024-04-22,60,60,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Funded Startup,Review Required,Yes,2024-05-30,D01,DES005,LOC02,Exited
+EX00681,ARV00914,2024-02-22,2024-03-23,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2024-04-24,D01,DES004,LOC02,Exited
+EX00682,ARV00126,2024-03-04,2024-04-08,60,35,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2024-05-04,D03,DES032,LOC01,Exited
+EX00683,ARV01658,2024-03-04,2024-03-27,60,23,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2024-05-04,D05,DES058,LOC02,Exited
+EX00684,ARV00381,2024-03-05,2024-03-05,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2024-04-01,D07,DES079,LOC06,Exited
+EX00685,ARV01498,2024-03-06,2024-04-14,60,39,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-05-09,D03,DES028,LOC05,Exited
+EX00686,ARV00006,2024-03-10,2024-04-09,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2024-05-12,D01,DES013,LOC02,Exited
+EX00687,ARV01686,2024-03-11,2024-05-10,60,60,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2024-06-11,D01,DES004,LOC02,Exited
+EX00688,ARV01711,2024-03-14,2024-03-14,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,,Not Applicable,No,No,2024-04-20,D07,DES082,LOC01,Exited
+EX00689,ARV01705,2024-03-14,2024-05-13,60,60,Voluntary,Career Growth / Promotion,Career,No,,Direct Competitor,Yes,Yes,2024-06-10,D04,DES041,LOC01,Exited
+EX00690,ARV00986,2024-03-17,2024-03-17,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,1.0,Not Applicable,No,No,2024-04-27,D01,DES005,LOC02,Exited
+EX00691,ARV01839,2024-03-18,2024-05-17,60,60,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2024-06-15,D01,DES005,LOC04,Exited
+EX00692,ARV00712,2024-03-18,2024-05-17,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Funded Startup,Yes,No,2024-06-17,D01,DES007,LOC04,Exited
+EX00693,ARV01428,2024-03-21,2024-05-01,60,41,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-06-13,D01,DES004,LOC04,Exited
+EX00694,ARV00016,2024-03-24,2024-03-24,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,4.0,Not Applicable,No,No,2024-05-02,D01,DES011,LOC01,Exited
+EX00695,ARV01215,2024-03-24,2024-04-23,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2024-06-04,D02,DES026,LOC01,Exited
+EX00696,ARV00876,2024-03-26,2024-04-19,60,24,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2024-05-14,D01,DES007,LOC03,Exited
+EX00697,ARV01894,2024-04-03,2024-06-02,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Global Capability Center (GCC),Yes,No,2024-07-16,D01,DES010,LOC02,Exited
+EX00698,ARV00995,2024-04-04,2024-06-03,60,60,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Product MNC,Review Required,Yes,2024-07-01,D11,DES126,LOC03,Exited
+EX00699,ARV01487,2024-04-08,2024-07-07,90,90,Voluntary,Onsite / Overseas Opportunity,Career,No,2.0,Overseas Employer,Review Required,Yes,2024-08-10,D01,DES011,LOC01,Exited
+EX00700,ARV01527,2024-04-10,2024-04-10,60,0,Involuntary,Absconding,Conduct,No,4.0,Not Applicable,No,No,2024-05-12,D01,DES004,LOC04,Exited
+EX00701,ARV00813,2024-04-15,2024-06-14,60,60,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2024-07-29,D01,DES008,LOC03,Exited
+EX00702,ARV01595,2024-04-18,2024-05-14,60,26,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2024-06-21,D07,DES078,LOC04,Exited
+EX00703,ARV01741,2024-04-19,2024-05-30,60,41,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,Yes,2024-06-26,D01,DES005,LOC01,Exited
+EX00704,ARV00634,2024-04-22,2024-06-21,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Direct Competitor,Review Required,Yes,2024-07-27,D06,DES068,LOC05,Exited
+EX00705,ARV01448,2024-04-22,2024-06-21,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Funded Startup,Yes,Yes,2024-08-01,D06,DES067,LOC01,Exited
+EX00706,ARV00406,2024-04-22,2024-06-21,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,Yes,2024-08-05,D09,DES103,LOC01,Exited
+EX00707,ARV00292,2024-04-23,2024-07-15,90,83,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2024-08-17,D03,DES035,LOC02,Exited
+EX00708,ARV01663,2024-04-23,2024-05-14,60,21,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2024-06-17,D07,DES078,LOC04,Exited
+EX00709,ARV00866,2024-04-26,2024-06-25,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-07-27,D10,DES115,LOC03,Exited
+EX00710,ARV01649,2024-04-28,2024-04-28,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,5.0,Not Applicable,No,No,2024-06-01,D01,DES011,LOC01,Exited
+EX00711,ARV01617,2024-04-29,2024-06-13,60,45,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-07-24,D06,DES068,LOC02,Exited
+EX00712,ARV01710,2024-04-29,2024-06-28,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-08-05,D01,DES005,LOC02,Exited
+EX00713,ARV00843,2024-05-02,2024-07-01,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2024-07-28,D06,DES067,LOC01,Exited
+EX00714,ARV01367,2024-05-06,2024-07-05,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Funded Startup,Yes,Yes,2024-08-04,D01,DES005,LOC02,Exited
+EX00715,ARV00940,2024-05-06,2024-07-05,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,No,2024-08-12,D01,DES008,LOC02,Exited
+EX00716,ARV01451,2024-05-09,2024-06-20,60,42,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-07-25,D01,DES009,LOC03,Exited
+EX00717,ARV00251,2024-05-10,2024-08-08,90,90,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,Funded Startup,Yes,Yes,2024-09-14,D03,DES037,LOC03,Exited
+EX00718,ARV00453,2024-05-10,2024-06-09,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2024-07-21,D10,DES116,LOC02,Exited
+EX00719,ARV00095,2024-05-13,2024-08-11,90,90,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2024-09-05,D07,DES084,LOC03,Exited
+EX00720,ARV01431,2024-05-14,2024-06-11,60,28,Voluntary,Career Growth / Promotion,Career,No,3.0,Direct Competitor,Yes,Yes,2024-07-07,D01,DES010,LOC02,Exited
+EX00721,ARV00465,2024-05-20,2024-07-19,60,60,Voluntary,Onsite / Overseas Opportunity,Career,Yes,4.0,Overseas Employer,Yes,Yes,2024-08-17,D01,DES010,LOC01,Exited
+EX00722,ARV00244,2024-05-20,2024-07-19,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,No,2024-08-23,D05,DES053,LOC02,Exited
+EX00723,ARV01276,2024-05-20,2024-07-19,60,60,Voluntary,Relocation / Moving Cities,Personal,No,2.0,Global Capability Center (GCC),Review Required,Yes,2024-08-31,D02,DES020,LOC03,Exited
+EX00724,ARV01533,2024-05-20,2024-07-19,60,60,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2024-08-22,D01,DES004,LOC05,Exited
+EX00725,ARV00820,2024-05-21,2024-06-20,60,30,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2024-07-25,D07,DES078,LOC01,Exited
+EX00726,ARV00326,2024-05-22,2024-05-22,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,5.0,Not Applicable,No,No,2024-06-29,D01,DES008,LOC03,Exited
+EX00727,ARV01360,2024-05-24,2024-07-23,60,60,Voluntary,Better Compensation,Compensation,No,1.0,Global Capability Center (GCC),Review Required,Yes,2024-08-18,D04,DES045,LOC04,Exited
+EX00728,ARV01121,2024-05-28,2024-07-27,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2024-09-04,D05,DES057,LOC02,Exited
+EX00729,ARV01783,2024-06-08,2024-06-08,60,0,Involuntary,Absconding,Conduct,No,3.0,Not Applicable,No,No,2024-07-03,D01,DES008,LOC01,Exited
+EX00730,ARV01838,2024-06-13,2024-08-12,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2024-09-22,D08,DES089,LOC02,Exited
+EX00731,ARV01032,2024-06-17,2024-09-15,90,90,Voluntary,Career Growth / Promotion,Career,No,2.0,Not Disclosed,Review Required,Yes,2024-10-29,D11,DES129,LOC01,Exited
+EX00732,ARV01015,2024-06-18,2024-09-16,90,90,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,No,2024-10-31,D04,DES048,LOC05,Exited
+EX00733,ARV01683,2024-06-20,2024-08-26,90,67,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2024-10-10,D03,DES035,LOC01,Exited
+EX00734,ARV01791,2024-06-21,2024-08-20,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,IT Services Company,Review Required,Yes,2024-09-24,D03,DES028,LOC01,Exited
+EX00735,ARV01319,2024-06-24,2024-08-23,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,2.0,Overseas Employer,Review Required,Yes,2024-09-20,D02,DES020,LOC02,Exited
+EX00736,ARV01820,2024-06-28,2024-08-27,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,Yes,2024-09-27,D01,DES005,LOC04,Exited
+EX00737,ARV01567,2024-07-08,2024-09-06,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2024-10-07,D01,DES004,LOC02,Exited
+EX00738,ARV01475,2024-07-08,2024-09-06,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2024-10-05,D05,DES055,LOC02,Exited
+EX00739,ARV01295,2024-07-08,2024-08-24,60,47,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,Yes,2024-10-05,D06,DES066,LOC03,Exited
+EX00740,ARV01217,2024-07-18,2024-09-16,60,60,Voluntary,Onsite / Overseas Opportunity,Career,Yes,5.0,Overseas Employer,Yes,Yes,2024-10-19,D03,DES032,LOC01,Exited
+EX00741,ARV01753,2024-07-22,2024-09-20,60,60,Voluntary,Manager / Team Issues,Work Environment,No,1.0,Direct Competitor,Review Required,Yes,2024-10-30,D08,DES092,LOC01,Exited
+EX00742,ARV00897,2024-07-23,2024-08-24,60,32,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2024-09-26,D01,DES008,LOC01,Exited
+EX00743,ARV00896,2024-07-23,2024-09-21,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,No,2024-10-27,D04,DES042,LOC02,Exited
+EX00744,ARV01081,2024-07-25,2024-09-23,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2024-10-27,D11,DES128,LOC02,Exited
+EX00745,ARV00035,2024-08-05,2024-11-03,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Funded Startup,Yes,Yes,2024-12-11,D07,DES084,LOC01,Exited
+EX00746,ARV01958,2024-08-05,2024-10-04,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,No,2024-11-16,D03,DES028,LOC03,Exited
+EX00747,ARV01796,2024-08-09,2024-10-02,60,54,Voluntary,Better Compensation,Compensation,Yes,4.0,Funded Startup,Yes,Yes,2024-11-13,D02,DES019,LOC03,Exited
+EX00748,ARV01627,2024-08-12,2024-09-20,60,39,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2024-10-26,D01,DES006,LOC05,Exited
+EX00749,ARV01576,2024-08-14,2024-10-13,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,No,2024-11-13,D07,DES078,LOC01,Exited
+EX00750,ARV01388,2024-08-21,2024-10-20,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2024-11-15,D05,DES054,LOC06,Exited
+EX00751,ARV00943,2024-08-26,2024-10-25,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2024-11-22,D01,DES006,LOC03,Exited
+EX00752,ARV01316,2024-08-30,2024-09-29,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2024-11-04,D06,DES073,LOC02,Exited
+EX00753,ARV01563,2024-09-02,2024-09-02,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,4.0,Not Applicable,No,No,2024-10-07,D01,DES004,LOC01,Exited
+EX00754,ARV01846,2024-09-09,2024-09-09,60,0,Involuntary,Absconding,Conduct,No,,Not Applicable,No,No,2024-10-05,D02,DES022,LOC05,Exited
+EX00755,ARV01502,2024-09-09,2024-11-08,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2024-12-17,D01,DES004,LOC03,Exited
+EX00756,ARV00607,2024-09-09,2024-11-08,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Product MNC,Review Required,Yes,2024-12-14,D02,DES020,LOC03,Exited
+EX00757,ARV01881,2024-09-11,2024-11-10,60,60,Voluntary,Better Compensation,Compensation,No,,Product MNC,Yes,Yes,2024-12-11,D01,DES005,LOC01,Exited
+EX00758,ARV01076,2024-09-12,2024-10-17,60,35,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,No,2024-11-24,D06,DES066,LOC05,Exited
+EX00759,ARV00743,2024-09-16,2024-11-15,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Direct Competitor,Yes,Yes,2024-12-25,D01,DES005,LOC02,Exited
+EX00760,ARV01298,2024-09-16,2024-11-06,60,51,Voluntary,Better Compensation,Compensation,Yes,5.0,IT Services Company,Yes,Yes,2024-12-07,D06,DES069,LOC05,Exited
+EX00761,ARV01615,2024-09-16,2024-11-15,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Product MNC,Review Required,No,2024-12-18,D10,DES114,LOC01,Exited
+EX00762,ARV01574,2024-09-23,2024-10-13,60,20,Voluntary,Better Compensation,Compensation,No,3.0,IT Services Company,Yes,Yes,2024-11-11,D01,DES004,LOC01,Exited
+EX00763,ARV00535,2024-09-24,2024-11-23,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2024-12-21,D08,DES089,LOC01,Exited
+EX00764,ARV01608,2024-09-25,2024-11-17,60,53,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-12-25,D11,DES128,LOC01,Exited
+EX00765,ARV01548,2024-09-26,2024-11-25,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,No,2024-12-28,D01,DES004,LOC01,Exited
+EX00766,ARV00185,2024-09-26,2024-11-25,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2024-12-20,D09,DES100,LOC03,Exited
+EX00767,ARV01078,2024-09-27,2024-11-26,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,2.0,Overseas Employer,Review Required,Yes,2025-01-03,D01,DES009,LOC06,Exited
+EX00768,ARV01786,2024-09-30,2024-11-13,60,44,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,No,2024-12-08,D06,DES066,LOC01,Exited
+EX00769,ARV01684,2024-10-03,2024-12-01,60,59,Voluntary,Relocation / Moving Cities,Personal,No,2.0,Direct Competitor,Review Required,Yes,2024-12-31,D03,DES031,LOC03,Exited
+EX00770,ARV00982,2024-10-04,2024-12-03,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2024-12-31,D04,DES042,LOC02,Exited
+EX00771,ARV01539,2024-10-07,2024-12-06,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2025-01-06,D01,DES004,LOC04,Exited
+EX00772,ARV01625,2024-10-08,2024-12-07,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,5.0,Funded Startup,Yes,Yes,2025-01-21,D03,DES028,LOC01,Exited
+EX00773,ARV00846,2024-10-14,2024-12-13,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-01-10,D10,DES113,LOC04,Exited
+EX00774,ARV01961,2024-10-16,2024-10-31,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2024-12-02,D03,DES028,LOC05,Exited
+EX00775,ARV00306,2024-10-17,2024-11-16,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2024-12-13,D01,DES007,LOC02,Exited
+EX00776,ARV01793,2024-10-22,2024-12-02,60,41,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2025-01-13,D06,DES066,LOC01,Exited
+EX00777,ARV00467,2024-10-23,2024-12-22,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,No,2025-02-02,D11,DES126,LOC06,Exited
+EX00778,ARV01873,2024-10-28,2024-11-28,60,31,Voluntary,Work-Life Balance / Workload,Work Environment,No,,IT Services Company,Yes,Yes,2024-12-31,D07,DES078,LOC04,Exited
+EX00779,ARV00530,2024-10-28,2024-12-27,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Funded Startup,Review Required,Yes,2025-01-23,D09,DES103,LOC01,Exited
+EX00780,ARV01896,2024-10-29,2024-12-28,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2025-01-27,D01,DES010,LOC01,Exited
+EX00781,ARV00272,2024-10-29,2024-12-21,90,53,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,Product MNC,Yes,Yes,2025-01-27,D02,DES024,LOC02,Exited
+EX00782,ARV01986,2024-11-02,2024-11-17,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2024-12-25,D01,DES004,LOC05,Exited
+EX00783,ARV01809,2024-11-05,2025-01-01,60,57,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Direct Competitor,Yes,Yes,2025-02-08,D06,DES066,LOC05,Exited
+EX00784,ARV01126,2024-11-11,2024-12-11,60,30,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2025-01-12,D01,DES004,LOC03,Exited
+EX00785,ARV00431,2024-11-11,2025-01-10,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2025-02-05,D05,DES058,LOC01,Exited
+EX00786,ARV01327,2024-11-11,2025-01-10,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2025-02-17,D02,DES019,LOC04,Exited
+EX00787,ARV01643,2024-11-11,2025-01-10,60,60,Voluntary,Personal / Family Reasons,Personal,No,2.0,Not Disclosed,Review Required,Yes,2025-02-06,D06,DES067,LOC05,Exited
+EX00788,ARV00374,2024-11-15,2024-12-23,90,38,Voluntary,Personal / Family Reasons,Personal,Yes,5.0,Not Disclosed,Yes,Yes,2025-01-21,D07,DES082,LOC04,Exited
+EX00789,ARV00340,2024-11-19,2024-12-09,90,20,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,Yes,2025-01-06,D01,DES011,LOC04,Exited
+EX00790,ARV01996,2024-11-21,2025-01-20,60,60,Voluntary,Better Compensation,Compensation,No,,Global Capability Center (GCC),Yes,Yes,2025-02-24,D07,DES080,LOC04,Exited
+EX00791,ARV01790,2024-11-25,2025-01-08,60,44,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-02-08,D01,DES004,LOC01,Exited
+EX00792,ARV00473,2024-11-26,2024-12-30,60,34,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2025-02-05,D04,DES046,LOC01,Exited
+EX00793,ARV01516,2024-11-28,2025-01-27,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,IT Services Company,Yes,Yes,2025-02-27,D03,DES028,LOC06,Exited
+EX00794,ARV01386,2024-11-28,2025-01-27,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,Yes,2025-03-12,D06,DES067,LOC04,Exited
+EX00795,ARV01010,2024-12-02,2025-01-31,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2025-03-01,D07,DES080,LOC01,Exited
+EX00796,ARV01226,2024-12-04,2025-01-02,60,29,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2025-02-15,D03,DES031,LOC02,Exited
+EX00797,ARV01974,2024-12-05,2025-02-03,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2025-03-15,D01,DES004,LOC01,Exited
+EX00798,ARV00061,2024-12-10,2025-03-10,90,90,Voluntary,Started Own Venture,Career,No,3.0,Own Venture,Yes,No,2025-04-21,D01,DES011,LOC01,Exited
+EX00799,ARV00965,2024-12-15,2025-01-14,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-02-25,D11,DES125,LOC06,Exited
+EX00800,ARV00160,2024-12-16,2025-02-14,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2025-03-21,D01,DES008,LOC01,Exited
+EX00801,ARV01151,2024-12-16,2025-02-14,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Funded Startup,Yes,Yes,2025-03-22,D01,DES004,LOC04,Exited
+EX00802,ARV01184,2024-12-16,2025-03-16,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2025-04-23,D03,DES035,LOC02,Exited
+EX00803,ARV01804,2024-12-17,2025-02-15,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Product MNC,Yes,No,2025-03-31,D06,DES066,LOC02,Exited
+EX00804,ARV01512,2024-12-18,2025-02-16,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Not Disclosed,Yes,Yes,2025-03-26,D01,DES004,LOC01,Exited
+EX00805,ARV01142,2024-12-20,2025-02-11,60,53,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Funded Startup,Yes,Yes,2025-03-19,D02,DES020,LOC01,Exited
+EX00806,ARV01807,2024-12-20,2025-01-30,60,41,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2025-02-26,D01,DES004,LOC03,Exited
+EX00807,ARV01405,2024-12-20,2025-02-18,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,IT Services Company,Yes,Yes,2025-03-20,D06,DES067,LOC05,Exited
+EX00808,ARV00391,2024-12-22,2025-01-21,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-02-17,D01,DES005,LOC02,Exited
+EX00809,ARV01993,2024-12-23,2025-02-21,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Direct Competitor,Yes,Yes,2025-04-01,D09,DES105,LOC03,Exited
+EX00810,ARV01914,2024-12-23,2025-01-15,60,23,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,Yes,2025-02-12,D07,DES078,LOC04,Exited
+EX00811,ARV00568,2024-12-23,2025-01-25,60,33,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-03-11,D01,DES005,LOC01,Exited
+EX00812,ARV00380,2024-12-23,2025-02-02,60,41,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-03-17,D01,DES005,LOC05,Exited
+EX00813,ARV01751,2024-12-23,2025-02-01,60,40,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2025-03-17,D06,DES066,LOC03,Exited
+EX00814,ARV01798,2024-12-24,2025-02-22,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2025-03-19,D02,DES019,LOC05,Exited
+EX00815,ARV01193,2024-12-27,2025-02-25,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-04-06,D06,DES066,LOC06,Exited
+EX00816,ARV00488,2024-12-27,2025-02-25,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,Yes,2025-03-22,D03,DES033,LOC04,Exited
+EX00817,ARV01340,2024-12-30,2025-03-30,90,90,Voluntary,Health Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2025-05-13,D05,DES062,LOC01,Exited
+EX00818,ARV01970,2025-01-03,2025-03-04,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,IT Services Company,Yes,Yes,2025-04-15,D06,DES066,LOC02,Exited
+EX00819,ARV01426,2025-01-06,2025-03-07,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2025-04-11,D03,DES032,LOC05,Exited
+EX00820,ARV00335,2025-01-13,2025-03-04,90,50,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Funded Startup,Yes,Yes,2025-04-12,D06,DES072,LOC03,Exited
+EX00821,ARV00428,2025-01-15,2025-04-15,90,90,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Product MNC,Yes,Yes,2025-05-27,D07,DES083,LOC03,Exited
+EX00822,ARV01147,2025-01-15,2025-03-16,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2025-04-25,D01,DES005,LOC01,Exited
+EX00823,ARV00775,2025-01-16,2025-02-15,60,30,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,No,2025-03-24,D09,DES102,LOC03,Exited
+EX00824,ARV01260,2025-01-17,2025-04-17,90,90,Voluntary,Better Compensation,Compensation,No,2.0,Global Capability Center (GCC),Review Required,No,2025-05-27,D01,DES012,LOC01,Exited
+EX00825,ARV01951,2025-01-20,2025-03-21,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2025-04-26,D01,DES004,LOC03,Exited
+EX00826,ARV00554,2025-01-20,2025-03-21,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Funded Startup,Yes,Yes,2025-04-29,D02,DES019,LOC02,Exited
+EX00827,ARV00994,2025-01-20,2025-01-20,90,0,Involuntary,Absconding,Conduct,No,3.0,Not Applicable,No,No,2025-02-23,D03,DES038,LOC01,Exited
+EX00828,ARV00334,2025-01-22,2025-03-23,90,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,Yes,2025-04-17,D06,DES071,LOC05,Exited
+EX00829,ARV01673,2025-01-24,2025-01-24,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,1.0,Not Applicable,No,No,2025-02-26,D06,DES073,LOC05,Exited
+EX00830,ARV01565,2025-01-27,2025-03-28,60,60,Voluntary,Career Growth / Promotion,Career,Yes,5.0,IT Services Company,Yes,Yes,2025-05-01,D01,DES004,LOC03,Exited
+EX00831,ARV01939,2025-01-27,2025-03-28,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,Yes,2025-04-25,D04,DES042,LOC04,Exited
+EX00832,ARV01262,2025-01-29,2025-03-30,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2025-05-05,D01,DES005,LOC04,Exited
+EX00833,ARV02015,2025-02-03,2025-04-04,60,60,Voluntary,Relocation / Moving Cities,Personal,No,,Funded Startup,Yes,No,2025-05-16,D01,DES008,LOC02,Exited
+EX00834,ARV01844,2025-02-03,2025-04-04,60,60,Voluntary,Career Growth / Promotion,Career,No,,IT Services Company,Yes,Yes,2025-05-06,D01,DES009,LOC03,Exited
+EX00835,ARV01812,2025-02-03,2025-04-04,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2025-05-11,D02,DES019,LOC02,Exited
+EX00836,ARV01224,2025-02-04,2025-03-02,60,26,Voluntary,Personal / Family Reasons,Personal,Yes,5.0,Not Disclosed,Yes,Yes,2025-04-15,D07,DES078,LOC03,Exited
+EX00837,ARV00941,2025-02-10,2025-04-11,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-05-06,D03,DES028,LOC02,Exited
+EX00838,ARV00983,2025-02-10,2025-04-11,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2025-05-19,D11,DES124,LOC06,Exited
+EX00839,ARV00865,2025-02-11,2025-03-20,90,37,Voluntary,Career Growth / Promotion,Career,No,3.0,Global Capability Center (GCC),Yes,No,2025-04-17,D02,DES024,LOC02,Exited
+EX00840,ARV01161,2025-02-11,2025-04-12,60,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,Yes,2025-05-11,D01,DES005,LOC06,Exited
+EX00841,ARV01698,2025-02-12,2025-03-26,60,42,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2025-04-24,D03,DES028,LOC02,Exited
+EX00842,ARV00287,2025-02-14,2025-05-15,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,No,2025-06-26,D06,DES071,LOC01,Exited
+EX00843,ARV00919,2025-02-15,2025-02-15,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2025-03-26,D02,DES022,LOC02,Exited
+EX00844,ARV00833,2025-02-17,2025-04-18,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2025-05-13,D07,DES078,LOC04,Exited
+EX00845,ARV01573,2025-02-19,2025-04-12,60,52,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2025-05-07,D01,DES004,LOC03,Exited
+EX00846,ARV01656,2025-02-20,2025-02-20,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2025-04-05,D10,DES118,LOC01,Exited
+EX00847,ARV00853,2025-02-24,2025-04-15,60,50,Voluntary,Career Growth / Promotion,Career,Yes,4.0,IT Services Company,Yes,Yes,2025-05-24,D01,DES006,LOC04,Exited
+EX00848,ARV01792,2025-02-24,2025-04-25,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2025-05-24,D01,DES004,LOC02,Exited
+EX00849,ARV00286,2025-03-01,2025-03-31,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-04-28,D09,DES102,LOC03,Exited
+EX00850,ARV01672,2025-03-03,2025-05-02,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Product MNC,Review Required,No,2025-06-04,D07,DES079,LOC04,Exited
+EX00851,ARV02037,2025-03-03,2025-03-18,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2025-05-01,D03,DES034,LOC01,Exited
+EX00852,ARV00059,2025-03-13,2025-05-12,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Funded Startup,Review Required,Yes,2025-06-18,D02,DES023,LOC02,Exited
+EX00853,ARV01645,2025-03-18,2025-05-17,60,60,Voluntary,Onsite / Overseas Opportunity,Career,No,3.0,Overseas Employer,Yes,Yes,2025-06-17,D01,DES010,LOC01,Exited
+EX00854,ARV00517,2025-03-20,2025-06-18,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2025-07-16,D01,DES012,LOC01,Exited
+EX00855,ARV00503,2025-03-24,2025-05-23,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Product MNC,Review Required,Yes,2025-06-19,D10,DES114,LOC02,Exited
+EX00856,ARV01849,2025-03-24,2025-05-03,60,40,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Funded Startup,Yes,Yes,2025-06-14,D06,DES068,LOC03,Exited
+EX00857,ARV00086,2025-03-28,2025-03-28,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2025-04-29,D02,DES024,LOC01,Exited
+EX00858,ARV01461,2025-03-29,2025-04-28,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-06-06,D01,DES012,LOC01,Exited
+EX00859,ARV01047,2025-03-31,2025-03-31,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2025-05-03,D01,DES012,LOC05,Exited
+EX00860,ARV00237,2025-04-01,2025-05-31,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Product MNC,Yes,Yes,2025-07-03,D08,DES093,LOC02,Exited
+EX00861,ARV01987,2025-04-04,2025-05-11,60,37,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-06-17,D02,DES019,LOC01,Exited
+EX00862,ARV01223,2025-04-07,2025-06-06,60,60,Voluntary,Relocation / Moving Cities,Personal,No,2.0,Direct Competitor,Review Required,Yes,2025-07-17,D11,DES126,LOC02,Exited
+EX00863,ARV01058,2025-04-09,2025-07-08,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,IT Services Company,Yes,Yes,2025-08-03,D05,DES063,LOC03,Exited
+EX00864,ARV01681,2025-04-10,2025-04-10,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2025-05-22,D01,DES005,LOC01,Exited
+EX00865,ARV00935,2025-04-14,2025-05-18,60,34,Voluntary,Better Compensation,Compensation,Yes,4.0,Funded Startup,Yes,Yes,2025-06-28,D01,DES005,LOC02,Exited
+EX00866,ARV01362,2025-04-17,2025-07-16,90,90,Voluntary,Health Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2025-08-26,D07,DES084,LOC06,Exited
+EX00867,ARV01470,2025-04-17,2025-06-16,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2025-07-18,D06,DES070,LOC05,Exited
+EX00868,ARV01346,2025-04-21,2025-06-20,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2025-07-16,D01,DES010,LOC01,Exited
+EX00869,ARV00528,2025-04-24,2025-06-23,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,IT Services Company,Review Required,Yes,2025-08-06,D05,DES057,LOC05,Exited
+EX00870,ARV01616,2025-04-28,2025-06-27,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2025-07-24,D01,DES009,LOC05,Exited
+EX00871,ARV01795,2025-05-05,2025-06-12,60,38,Voluntary,Career Growth / Promotion,Career,No,2.0,IT Services Company,Review Required,No,2025-07-20,D01,DES004,LOC03,Exited
+EX00872,ARV00724,2025-05-05,2025-07-04,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Funded Startup,Review Required,Yes,2025-08-17,D06,DES069,LOC02,Exited
+EX00873,ARV01061,2025-05-05,2025-07-04,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Product MNC,Yes,No,2025-07-29,D01,DES005,LOC06,Exited
+EX00874,ARV01916,2025-05-06,2025-07-05,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Product MNC,Review Required,Yes,2025-08-05,D06,DES066,LOC02,Exited
+EX00875,ARV01636,2025-05-09,2025-08-07,90,90,Voluntary,Health Reasons,Personal,Yes,5.0,Not Disclosed,Yes,Yes,2025-09-12,D01,DES011,LOC01,Exited
+EX00876,ARV01519,2025-05-14,2025-07-13,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Global Capability Center (GCC),Yes,No,2025-08-07,D01,DES005,LOC02,Exited
+EX00877,ARV01754,2025-05-16,2025-06-15,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-07-11,D04,DES042,LOC03,Exited
+EX00878,ARV01871,2025-05-16,2025-08-14,90,90,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2025-09-28,D08,DES094,LOC01,Exited
+EX00879,ARV01407,2025-05-19,2025-07-18,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,Yes,2025-08-12,D07,DES078,LOC01,Exited
+EX00880,ARV00573,2025-05-21,2025-07-20,60,60,Voluntary,Career Growth / Promotion,Career,Yes,4.0,IT Services Company,Yes,Yes,2025-08-19,D01,DES008,LOC05,Exited
+EX00881,ARV01713,2025-05-26,2025-07-25,60,60,Voluntary,Better Compensation,Compensation,Yes,5.0,Not Disclosed,Yes,Yes,2025-09-01,D06,DES069,LOC05,Exited
+EX00882,ARV01096,2025-05-26,2025-08-24,90,90,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2025-10-01,D07,DES084,LOC04,Exited
+EX00883,ARV00894,2025-05-26,2025-07-25,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2025-09-01,D06,DES066,LOC03,Exited
+EX00884,ARV01313,2025-05-27,2025-07-26,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2025-08-30,D06,DES066,LOC05,Exited
+EX00885,ARV00182,2025-05-28,2025-05-28,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2025-06-23,D01,DES015,LOC03,Exited
+EX00886,ARV02066,2025-05-28,2025-07-27,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Career Break,Yes,No,2025-08-23,D06,DES068,LOC01,Exited
+EX00887,ARV01164,2025-06-02,2025-07-09,60,37,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2025-08-10,D01,DES004,LOC05,Exited
+EX00888,ARV02059,2025-06-02,2025-06-17,90,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2025-07-18,D08,DES094,LOC02,Exited
+EX00889,ARV01931,2025-06-04,2025-07-20,60,46,Voluntary,Manager / Team Issues,Work Environment,No,3.0,IT Services Company,Yes,Yes,2025-09-02,D08,DES093,LOC05,Exited
+EX00890,ARV01911,2025-06-05,2025-06-05,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,3.0,Not Applicable,No,No,2025-07-08,D01,DES011,LOC03,Exited
+EX00891,ARV00809,2025-06-09,2025-08-04,60,56,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Funded Startup,Yes,Yes,2025-09-06,D02,DES020,LOC05,Exited
+EX00892,ARV01664,2025-06-10,2025-07-18,90,38,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,No,2025-08-24,D03,DES035,LOC01,Exited
+EX00893,ARV01860,2025-06-12,2025-08-11,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Not Disclosed,Yes,Yes,2025-09-05,D01,DES008,LOC05,Exited
+EX00894,ARV01870,2025-06-13,2025-06-13,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2025-07-17,D10,DES120,LOC05,Exited
+EX00895,ARV00233,2025-06-16,2025-08-15,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-09-17,D01,DES008,LOC04,Exited
+EX00896,ARV01805,2025-06-16,2025-07-19,60,33,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,Yes,2025-09-02,D02,DES019,LOC04,Exited
+EX00897,ARV00417,2025-06-16,2025-09-14,90,90,Voluntary,Personal / Family Reasons,Personal,No,3.0,Not Disclosed,Yes,Yes,2025-10-12,D07,DES083,LOC02,Exited
+EX00898,ARV01230,2025-06-23,2025-08-22,60,60,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,No,2025-10-06,D05,DES055,LOC05,Exited
+EX00899,ARV01957,2025-06-25,2025-08-24,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2025-09-18,D01,DES004,LOC03,Exited
+EX00900,ARV00811,2025-06-27,2025-08-26,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2025-09-24,D01,DES009,LOC03,Exited
+EX00901,ARV01581,2025-07-07,2025-09-05,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,5.0,Not Disclosed,Yes,Yes,2025-10-10,D03,DES033,LOC03,Exited
+EX00902,ARV00466,2025-07-08,2025-10-06,90,90,Voluntary,Better Compensation,Compensation,No,2.0,Product MNC,Review Required,Yes,2025-11-07,D01,DES014,LOC01,Exited
+EX00903,ARV02145,2025-07-08,2025-08-19,60,42,Voluntary,Relocation / Moving Cities,Personal,No,,Funded Startup,Yes,Yes,2025-09-21,D06,DES066,LOC01,Exited
+EX00904,ARV02041,2025-07-09,2025-09-07,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2025-10-21,D01,DES008,LOC02,Exited
+EX00905,ARV00408,2025-07-10,2025-10-08,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,5.0,Product MNC,Yes,No,2025-11-02,D06,DES071,LOC03,Exited
+EX00906,ARV01766,2025-07-11,2025-09-09,60,60,Voluntary,Better Compensation,Compensation,No,2.0,IT Services Company,Review Required,Yes,2025-10-21,D07,DES079,LOC04,Exited
+EX00907,ARV02065,2025-07-14,2025-09-12,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Direct Competitor,Yes,Yes,2025-10-27,D01,DES008,LOC01,Exited
+EX00908,ARV01816,2025-07-14,2025-09-12,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-10-14,D05,DES053,LOC04,Exited
+EX00909,ARV02033,2025-07-21,2025-09-07,60,48,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,No,2025-10-14,D11,DES124,LOC01,Exited
+EX00910,ARV01740,2025-07-23,2025-09-21,60,60,Voluntary,Health Reasons,Personal,Yes,4.0,Career Break,Yes,Yes,2025-10-29,D07,DES080,LOC05,Exited
+EX00911,ARV02097,2025-07-25,2025-09-21,60,58,Voluntary,Career Growth / Promotion,Career,No,,IT Services Company,Yes,Yes,2025-10-21,D06,DES066,LOC05,Exited
+EX00912,ARV00845,2025-08-01,2025-09-24,60,54,Voluntary,Career Growth / Promotion,Career,No,3.0,IT Services Company,Yes,Yes,2025-10-22,D01,DES010,LOC01,Exited
+EX00913,ARV01282,2025-08-01,2025-10-30,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Global Capability Center (GCC),Yes,No,2025-12-13,D04,DES048,LOC03,Exited
+EX00914,ARV01927,2025-08-04,2025-10-03,60,60,Voluntary,Higher Studies,Education,No,3.0,Higher Studies,Yes,Yes,2025-10-28,D06,DES068,LOC05,Exited
+EX00915,ARV02199,2025-08-07,2025-10-06,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2025-11-01,D02,DES019,LOC05,Exited
+EX00916,ARV01866,2025-08-07,2025-10-06,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Not Disclosed,Yes,Yes,2025-11-17,D06,DES067,LOC01,Exited
+EX00917,ARV01982,2025-08-11,2025-10-10,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2025-11-08,D03,DES028,LOC01,Exited
+EX00918,ARV02111,2025-08-11,2025-10-10,60,60,Voluntary,Personal / Family Reasons,Personal,No,,Not Disclosed,Yes,Yes,2025-11-22,D03,DES029,LOC01,Exited
+EX00919,ARV00404,2025-08-11,2025-10-10,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Product MNC,Yes,Yes,2025-11-07,D01,DES008,LOC02,Exited
+EX00920,ARV02012,2025-08-13,2025-10-12,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,,Product MNC,Yes,Yes,2025-11-19,D07,DES080,LOC01,Exited
+EX00921,ARV01907,2025-08-14,2025-10-13,60,60,Voluntary,Personal / Family Reasons,Personal,No,2.0,Not Disclosed,Review Required,Yes,2025-11-10,D01,DES005,LOC03,Exited
+EX00922,ARV00033,2025-08-14,2025-11-12,90,90,Voluntary,Better Compensation,Compensation,Yes,4.0,Global Capability Center (GCC),Yes,Yes,2025-12-19,D04,DES051,LOC01,Exited
+EX00923,ARV01777,2025-08-16,2025-09-15,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-10-29,D02,DES022,LOC05,Exited
+EX00924,ARV01723,2025-08-28,2025-09-27,60,30,Voluntary,Relocation / Moving Cities,Personal,No,3.0,IT Services Company,Yes,Yes,2025-10-26,D05,DES058,LOC06,Exited
+EX00925,ARV01904,2025-08-28,2025-10-27,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-11-26,D01,DES005,LOC02,Exited
+EX00926,ARV01464,2025-08-29,2025-10-28,60,60,Voluntary,Manager / Team Issues,Work Environment,No,3.0,Funded Startup,Yes,Yes,2025-12-12,D07,DES080,LOC04,Exited
+EX00927,ARV02141,2025-08-31,2025-09-15,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2025-10-10,D06,DES068,LOC01,Exited
+EX00928,ARV01311,2025-09-02,2025-11-01,60,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,Yes,2025-11-26,D01,DES005,LOC02,Exited
+EX00929,ARV00054,2025-09-03,2025-11-06,90,64,Voluntary,Onsite / Overseas Opportunity,Career,No,2.0,Overseas Employer,Review Required,Yes,2025-12-12,D06,DES074,LOC05,Exited
+EX00930,ARV01942,2025-09-05,2025-11-04,60,60,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,Yes,2025-11-30,D01,DES005,LOC01,Exited
+EX00931,ARV00954,2025-09-07,2025-10-07,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-11-09,D12,DES135,LOC04,Exited
+EX00932,ARV01908,2025-09-08,2025-11-07,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2025-12-07,D01,DES007,LOC04,Exited
+EX00933,ARV01995,2025-09-08,2025-11-07,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Product MNC,Review Required,Yes,2025-12-06,D03,DES028,LOC02,Exited
+EX00934,ARV01952,2025-09-09,2025-10-20,60,41,Voluntary,Higher Studies,Education,Yes,4.0,Higher Studies,Yes,No,2025-12-01,D06,DES066,LOC05,Exited
+EX00935,ARV01991,2025-09-10,2025-11-09,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2025-12-04,D07,DES076,LOC04,Exited
+EX00936,ARV02052,2025-09-12,2025-11-11,60,60,Voluntary,Career Growth / Promotion,Career,No,,Funded Startup,Yes,Yes,2025-12-12,D08,DES089,LOC01,Exited
+EX00937,ARV01878,2025-09-15,2025-11-14,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2025-12-19,D01,DES006,LOC06,Exited
+EX00938,ARV02149,2025-09-19,2025-10-04,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2025-11-10,D01,DES006,LOC01,Exited
+EX00939,ARV01621,2025-09-22,2025-12-21,90,90,Voluntary,Relocation / Moving Cities,Personal,No,1.0,Product MNC,Review Required,Yes,2026-01-29,D07,DES083,LOC02,Exited
+EX00940,ARV01752,2025-09-22,2025-09-22,90,0,Involuntary,Misconduct / Policy Violation,Conduct,No,2.0,Not Applicable,No,No,2025-10-17,D01,DES011,LOC06,Exited
+EX00941,ARV01934,2025-09-22,2025-11-21,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2025-12-19,D10,DES116,LOC01,Exited
+EX00942,ARV01522,2025-09-25,2025-11-24,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2026-01-01,D06,DES067,LOC01,Exited
+EX00943,ARV02000,2025-09-26,2025-11-25,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,Global Capability Center (GCC),Yes,Yes,2025-12-31,D03,DES030,LOC01,Exited
+EX00944,ARV02155,2025-09-27,2025-10-12,60,15,Involuntary,Probation Not Confirmed,Performance,No,,Not Applicable,Yes,No,2025-11-06,D03,DES029,LOC02,Exited
+EX00945,ARV00644,2025-09-29,2025-11-28,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Product MNC,Yes,Yes,2025-12-31,D09,DES098,LOC02,Exited
+EX00946,ARV00638,2025-09-29,2025-11-28,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2026-01-07,D01,DES005,LOC02,Exited
+EX00947,ARV01582,2025-10-03,2025-12-02,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Product MNC,Yes,Yes,2026-01-04,D04,DES043,LOC01,Exited
+EX00948,ARV00475,2025-10-06,2026-01-04,90,90,Voluntary,Work-Life Balance / Workload,Work Environment,No,3.0,Product MNC,Yes,Yes,2026-02-18,D03,DES036,LOC01,Serving Notice
+EX00949,ARV01508,2025-10-09,2025-12-08,60,60,Voluntary,Relocation / Moving Cities,Personal,Yes,4.0,IT Services Company,Yes,Yes,2026-01-06,D01,DES005,LOC04,Exited
+EX00950,ARV01393,2025-10-09,2025-11-20,60,42,Voluntary,Higher Studies,Education,No,2.0,Higher Studies,Review Required,Yes,2026-01-03,D07,DES076,LOC04,Exited
+EX00951,ARV01570,2025-10-13,2025-12-12,60,60,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2026-01-10,D02,DES019,LOC02,Exited
+EX00952,ARV01639,2025-10-16,2025-11-25,60,40,Voluntary,Career Growth / Promotion,Career,Yes,5.0,Global Capability Center (GCC),Yes,Yes,2025-12-24,D01,DES005,LOC05,Exited
+EX00953,ARV02202,2025-10-21,2025-12-20,60,60,Voluntary,Higher Studies,Education,No,,Higher Studies,Yes,Yes,2026-01-18,D05,DES053,LOC05,Exited
+EX00954,ARV02222,2025-10-21,2025-12-20,60,60,Voluntary,Better Compensation,Compensation,No,,Direct Competitor,Yes,No,2026-01-25,D01,DES004,LOC02,Exited
+EX00955,ARV00509,2025-10-22,2025-11-21,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2025-12-17,D01,DES012,LOC01,Exited
+EX00956,ARV01979,2025-10-23,2025-12-01,60,39,Voluntary,Relocation / Moving Cities,Personal,No,3.0,IT Services Company,Yes,No,2026-01-03,D01,DES004,LOC01,Exited
+EX00957,ARV02100,2025-10-24,2025-12-23,60,60,Voluntary,Better Compensation,Compensation,No,,Funded Startup,Yes,Yes,2026-01-31,D07,DES077,LOC04,Exited
+EX00958,ARV01436,2025-10-24,2025-12-23,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2026-02-06,D05,DES055,LOC02,Exited
+EX00959,ARV01024,2025-10-27,2026-01-25,90,90,Voluntary,Better Compensation,Compensation,No,2.0,Funded Startup,Review Required,Yes,2026-02-19,D02,DES024,LOC01,Serving Notice
+EX00960,ARV01299,2025-11-04,2026-02-02,90,90,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Not Disclosed,Yes,Yes,2026-03-05,D11,DES129,LOC04,Serving Notice
+EX00961,ARV02091,2025-11-10,2026-01-09,60,60,Voluntary,Career Growth / Promotion,Career,No,,IT Services Company,Yes,Yes,2026-02-10,D02,DES020,LOC03,Serving Notice
+EX00962,ARV00626,2025-11-11,2026-01-10,60,60,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2026-02-17,D01,DES005,LOC03,Serving Notice
+EX00963,ARV01372,2025-11-13,2026-01-12,60,60,Voluntary,Relocation / Moving Cities,Personal,No,3.0,Global Capability Center (GCC),Yes,Yes,2026-02-23,D03,DES030,LOC04,Serving Notice
+EX00964,ARV01417,2025-11-14,2025-12-28,60,44,Voluntary,Better Compensation,Compensation,No,3.0,Funded Startup,Yes,Yes,2026-02-05,D02,DES020,LOC06,Exited
+EX00965,ARV01483,2025-11-14,2025-12-27,90,43,Voluntary,Better Compensation,Compensation,Yes,5.0,Product MNC,Yes,Yes,2026-02-10,D01,DES011,LOC04,Exited
+EX00966,ARV01613,2025-11-14,2026-01-03,60,50,Voluntary,Career Growth / Promotion,Career,No,3.0,Product MNC,Yes,Yes,2026-01-31,D05,DES057,LOC02,Serving Notice
+EX00967,ARV01415,2025-11-17,2025-12-28,60,41,Voluntary,Better Compensation,Compensation,No,2.0,Product MNC,Review Required,Yes,2026-01-28,D08,DES093,LOC04,Exited
+EX00968,ARV01357,2025-11-19,2026-01-18,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,No,2.0,Funded Startup,Review Required,Yes,2026-02-24,D06,DES068,LOC01,Serving Notice
+EX00969,ARV01888,2025-11-19,2026-01-18,60,60,Voluntary,Manager / Team Issues,Work Environment,Yes,4.0,Product MNC,Yes,Yes,2026-02-21,D03,DES034,LOC06,Serving Notice
+EX00970,ARV00113,2025-11-20,2026-02-11,90,83,Voluntary,Better Compensation,Compensation,No,3.0,Global Capability Center (GCC),Yes,Yes,2026-03-15,D03,DES035,LOC02,Serving Notice
+EX00971,ARV01880,2025-11-24,2026-01-23,60,60,Voluntary,Higher Studies,Education,Yes,5.0,Higher Studies,Yes,Yes,2026-02-25,D06,DES067,LOC01,Serving Notice
+EX00972,ARV01853,2025-12-01,2026-01-30,60,60,Voluntary,Work-Life Balance / Workload,Work Environment,Yes,4.0,Product MNC,Yes,Yes,2026-02-27,D01,DES009,LOC01,Serving Notice
+EX00973,ARV01028,2025-12-02,2026-01-31,60,60,Voluntary,Personal / Family Reasons,Personal,Yes,4.0,Career Break,Yes,No,2026-03-12,D01,DES009,LOC05,Serving Notice
+EX00974,ARV00213,2025-12-04,2026-02-02,60,60,Voluntary,Better Compensation,Compensation,No,2.0,Global Capability Center (GCC),Review Required,Yes,2026-03-01,D01,DES005,LOC01,Serving Notice
+EX00975,ARV02030,2025-12-08,2026-02-06,60,60,Voluntary,Manager / Team Issues,Work Environment,No,,IT Services Company,Yes,No,2026-03-17,D11,DES128,LOC03,Serving Notice
+EX00976,ARV02074,2025-12-10,2026-02-08,60,60,Voluntary,Started Own Venture,Career,No,,Own Venture,Yes,No,2026-03-07,D09,DES103,LOC01,Serving Notice
+EX00977,ARV00613,2025-12-11,2026-03-11,90,90,Voluntary,Career Growth / Promotion,Career,Yes,4.0,Funded Startup,Yes,Yes,2026-04-12,D06,DES071,LOC05,Serving Notice
+EX00978,ARV02008,2025-12-11,2025-12-11,60,0,Involuntary,Misconduct / Policy Violation,Conduct,No,,Not Applicable,No,No,2026-01-11,D09,DES103,LOC06,Exited
+EX00979,ARV00124,2025-12-12,2026-01-11,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2026-02-08,D03,DES037,LOC06,Serving Notice
+EX00980,ARV00328,2025-12-12,2026-02-10,60,60,Voluntary,Career Growth / Promotion,Career,No,2.0,Global Capability Center (GCC),Review Required,Yes,2026-03-15,D01,DES005,LOC05,Serving Notice
+EX00981,ARV01552,2025-12-12,2026-02-10,60,60,Voluntary,Career Growth / Promotion,Career,Yes,5.0,IT Services Company,Yes,Yes,2026-03-19,D01,DES004,LOC02,Serving Notice
+EX00982,ARV01823,2025-12-15,2026-02-13,60,60,Voluntary,Personal / Family Reasons,Personal,No,3.0,Career Break,Yes,Yes,2026-03-17,D06,DES070,LOC02,Serving Notice
+EX00983,ARV02177,2025-12-16,2026-02-14,60,60,Voluntary,Career Growth / Promotion,Career,No,,IT Services Company,Yes,Yes,2026-03-19,D01,DES004,LOC01,Serving Notice
+EX00984,ARV02113,2025-12-17,2026-03-17,90,90,Voluntary,Better Compensation,Compensation,No,,IT Services Company,Yes,No,2026-04-26,D06,DES074,LOC06,Serving Notice
+EX00985,ARV00367,2025-12-21,2026-01-20,90,30,Involuntary,Performance (PIP Not Cleared),Performance,No,1.0,Not Applicable,No,No,2026-02-23,D02,DES024,LOC02,Serving Notice
+EX00986,ARV01700,2025-12-21,2026-01-20,60,30,Involuntary,Performance (PIP Not Cleared),Performance,No,2.0,Not Applicable,No,No,2026-03-04,D06,DES066,LOC01,Serving Notice
+EX00987,ARV01810,2025-12-26,2026-02-06,60,42,Voluntary,Personal / Family Reasons,Personal,No,2.0,Career Break,Review Required,Yes,2026-03-22,D02,DES019,LOC01,Serving Notice

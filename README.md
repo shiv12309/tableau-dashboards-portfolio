@@ -6,10 +6,7 @@ End-to-end business intelligence and data visualization workbooks built in **Tab
 
 | # | Dashboard / Workbook | Focus Area | Workbook File | Live Tableau Public Link |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Attribution & Retention** |
-<img width="1871" height="888" alt="image" src="https://github.com/user-attachments/assets/9ba2857d-e7dc-4ddf-a1a7-b3bc7c48e7d7" />
-
-Employee attrition trends, turnover drivers, and retention cohorts | [`Attribution and retention.twbx`](Attribution%20and%20retention.twbx) | [View on Tableau Public](#) |
+| 1 | **Attribution & Retention** | Employee attrition trends, turnover drivers, and retention cohorts | [`Attribution and retention.twbx`](Attribution%20and%20retention.twbx) | [View on Tableau Public](#) |
 | 2 | **Compensation & Payroll** | Salary structures, pay equity/distribution, and payroll cost breakdown | [`Compensation and payroll.twbx`](Compensation%20and%20payroll.twbx) | [View on Tableau Public](#) |
 | 3 | **Engagement & Attendance** | Monthly attendance patterns, absence/leave tracking, and engagement metrics | [`Engagement and Attendance.twbx`](Engagement%20and%20Attendance.twbx) | [View on Tableau Public](#) |
 | 4 | **Performance & L&D** | Employee performance ratings, training programs, and learning completion | [`Performance%20%26%20L%26D.twbx`](Performance%20%26%20L%26D.twbx) | [View on Tableau Public](#) |

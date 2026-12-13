@@ -1,0 +1,26 @@
+ProgramID,ProgramName,Category,DeliveryMode,DurationHours,CostPerParticipantINR,Provider,IsMandatory,TargetAudience
+TRN001,New Hire Orientation & Induction,Onboarding,Classroom,16.0,0,Internal - HR,Yes,All new joiners
+TRN002,POSH Awareness (Prevention of Sexual Harassment),Compliance,E-Learning,2.0,0,Internal - Legal & HR,Yes,All employees (annual)
+TRN003,Information Security & Data Privacy,Compliance,E-Learning,3.0,0,Internal - InfoSec,Yes,All employees (annual)
+TRN004,Code of Conduct & Business Ethics,Compliance,E-Learning,1.5,0,Internal - Legal,Yes,All new joiners
+TRN005,AWS Solutions Architect - Associate Prep,Technical,Virtual Instructor-Led,40.0,28000,AWS Training Partner,No,"Engineering, Infra"
+TRN006,Microsoft Azure Fundamentals (AZ-900),Technical,Online Self-Paced,12.0,4500,Microsoft Learn / Udemy Business,No,Technology
+TRN007,Advanced SQL for Analysts,Technical,Virtual Instructor-Led,16.0,9500,Internal - Data CoE,No,"Data, QA, Product"
+TRN008,Power BI Essentials,Technical,Online Self-Paced,14.0,3500,Udemy Business,No,"Data, Finance, Sales Ops"
+TRN009,Python for Data Analysis,Technical,Online Self-Paced,24.0,6000,Coursera,No,Data & Analytics
+TRN010,Docker & Kubernetes Fundamentals,Technical,Virtual Instructor-Led,20.0,15000,KnowledgeHut,No,"Engineering, Infra"
+TRN011,Selenium & Playwright Test Automation,Technical,Virtual Instructor-Led,24.0,12000,Internal - QA CoE,No,Quality Assurance
+TRN012,Spring Boot Microservices,Technical,Online Self-Paced,30.0,5500,Udemy Business,No,Engineering
+TRN013,React Advanced Patterns,Technical,Online Self-Paced,18.0,4500,Udemy Business,No,Engineering - Frontend
+TRN014,Generative AI for Developers,Technical,Virtual Instructor-Led,12.0,18000,Simplilearn,No,Technology (2024+)
+TRN015,First-Time Managers Program,Leadership,Classroom,24.0,35000,Internal - L&D,No,Newly promoted L5
+TRN016,Leadership Excellence Program,Leadership,Classroom,32.0,85000,External - Executive Education,No,L6 and above
+TRN017,Effective Business Communication,Behavioral,Virtual Instructor-Led,8.0,6500,Internal - L&D,No,L1-L3
+TRN018,Negotiation & Consultative Selling,Functional,Classroom,16.0,22000,External - Sales Academy,No,Sales & BD
+TRN019,Customer Empathy & Service Excellence,Functional,Classroom,12.0,7000,Internal - L&D,No,Customer Success & Support
+TRN020,Agile Scrum Master Certification,Certification,Virtual Instructor-Led,16.0,24000,KnowledgeHut,No,"Tech leads, PMs"
+TRN021,Time Management & Productivity,Behavioral,Online Self-Paced,4.0,1500,Udemy Business,No,All
+TRN022,Finance for Non-Finance Managers,Functional,Virtual Instructor-Led,8.0,9000,Internal - Finance,No,L5 and above
+TRN023,Product Discovery & Roadmapping Workshop,Functional,Classroom,12.0,16000,External - Product School,No,Product Management
+TRN024,Digital Marketing & SEO Masterclass,Functional,Online Self-Paced,20.0,8000,Coursera,No,Marketing
+TRN025,Interviewer Skills & Unbiased Hiring,Behavioral,Virtual Instructor-Led,4.0,0,Internal - Talent Acquisition,No,Interview panel members

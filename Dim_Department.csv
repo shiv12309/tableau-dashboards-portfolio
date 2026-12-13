@@ -1,0 +1,14 @@
+DepartmentID,DepartmentName,FunctionGroup,CostCenter,DepartmentHeadID,ApprovedHeadcount_FY2025_26
+D00,Executive Office,Leadership,CC-100,ARV00001,3
+D01,Engineering,Technology,CC-110,ARV00002,516
+D02,Quality Assurance,Technology,CC-120,ARV00021,148
+D03,Data & Analytics,Technology,CC-130,ARV00172,117
+D04,Product Management,Technology,CC-140,ARV00056,73
+D05,IT Infrastructure & Cloud Ops,Technology,CC-150,ARV00015,85
+D06,Customer Success & Support,Business,CC-210,ARV00024,173
+D07,Sales & Business Development,Business,CC-220,ARV00005,126
+D08,Marketing,Business,CC-230,ARV00140,52
+D09,Human Resources,Corporate,CC-310,ARV00004,56
+D10,Finance & Accounts,Corporate,CC-320,ARV00003,45
+D11,Administration & Facilities,Corporate,CC-330,ARV00009,32
+D12,Legal & Compliance,Corporate,CC-340,ARV00073,13

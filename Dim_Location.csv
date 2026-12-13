@@ -1,0 +1,7 @@
+LocationID,City,State,Region,OfficeAddress,OfficeType,SeatingCapacity,Country
+LOC01,Bengaluru,Karnataka,South,"Tower B, Outer Ring Road, Bellandur",Head Office,650,India
+LOC02,Pune,Maharashtra,West,"Phase 2, Hinjewadi IT Park",Development Center,320,India
+LOC03,Hyderabad,Telangana,South,"HITEC City, Madhapur",Development Center,340,India
+LOC04,Gurugram,Haryana,North,"Sector 44, Golf Course Road",Sales & Delivery Office,180,India
+LOC05,Chennai,Tamil Nadu,South,"OMR, Sholinganallur",Support & Delivery Center,180,India
+LOC06,Noida,Uttar Pradesh,North,"Sector 62, Noida",Development Center,120,India

@@ -27,9 +27,12 @@ Supporting source tables and reference sheets (such as dimension tables like `Di
 
 * **[Add 1–2 bullets on Attrition/Retention]:**
 <img width="1871" height="888" alt="image" src="https://github.com/user-attachments/assets/9ba2857d-e7dc-4ddf-a1a7-b3bc7c48e7d7" />
-* e.g., Highlighted which departments or tenures show the highest turnover and where retention interventions have the biggest impact.
-* **[Add 1–2 bullets on Compensation/Workforce]:** e.g., Identified compensation spread and headcount concentration across departments, locations, and designations.
-* **[Add 1–2 bullets on Attendance/Performance/Hiring]:** e.g., Surfaced monthly attendance patterns, training participation, and recruitment bottlenecks.
+  e.g., Highlighted which departments or tenures show the highest turnover and where retention interventions have the biggest impact.
+ **[Add 1–2 bullets on Compensation/Workforce]:**
+<img width="1880" height="900" alt="image" src="https://github.com/user-attachments/assets/156616c2-2016-4036-8e58-59deca73f882" />
+
+  e.g., Identified compensation spread and headcount concentration across departments, locations, and designations.
+ **[Add 1–2 bullets on Attendance/Performance/Hiring]:** e.g., Surfaced monthly attendance patterns, training participation, and recruitment bottlenecks.
 
 ## How to Open the Workbooks
 

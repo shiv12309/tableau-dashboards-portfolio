@@ -28,43 +28,43 @@ Supporting source tables and reference sheets (such as dimension tables like `Di
 ### 1. Attribution & Retention
 <img width="1871" height="888" alt="Attribution and Retention Dashboard" src="https://github.com/user-attachments/assets/9ba2857d-e7dc-4ddf-a1a7-b3bc7c48e7d7" />
 
-- **[Add takeaway 1]:** e.g., Highlighted which departments or tenures show the highest turnover.
-- **[Add takeaway 2]:** e.g., Identified where retention interventions have the biggest impact.
+- **Turnover Drivers:** Highlighted which departments and tenure bands show the highest employee attrition.
+- **Retention Focus:** Pinpointed cohorts where targeted retention interventions can have the greatest impact.
 - **Download:** [`Attribution and retention.twbx`](Attribution%20and%20retention.twbx) · [Back to table](#dashboards-included)
 
 ### 2. Compensation & Payroll
 <img width="1880" height="900" alt="Compensation and Payroll Dashboard" src="https://github.com/user-attachments/assets/156616c2-2016-4036-8e58-59deca73f882" />
 
-- **[Add takeaway 1]:** e.g., Mapped salary bands and pay equity gaps across levels.
-- **[Add takeaway 2]:** e.g., Broke down fixed vs. variable payroll costs by department.
+- **Pay Distribution:** Mapped salary bands and compensation spread across roles and organizational levels.
+- **Payroll Breakdown:** Tracked overall payroll cost distribution across departments and employee segments.
 - **Download:** [`Compensation and payroll.twbx`](Compensation%20and%20payroll.twbx) · [Back to table](#dashboards-included)
 
 ### 3. Engagement & Attendance
 <img width="1647" height="898" alt="Engagement and Attendance Dashboard" src="https://github.com/user-attachments/assets/6ae09163-97d5-49d8-9ab3-c4178ebd41e4" />
 
-- **[Add takeaway 1]:** e.g., Surfaced seasonal spikes in absenteeism and leave utilization.
-- **[Add takeaway 2]:** e.g., Tracked engagement scores alongside attendance consistency.
+- **Attendance Patterns:** Surfaced monthly attendance trends, absenteeism spikes, and leave utilization.
+- **Engagement Tracking:** Connected employee engagement scores with day-to-day attendance consistency.
 - **Download:** [`Engagement and Attendance.twbx`](Engagement%20and%20Attendance.twbx) · [Back to table](#dashboards-included)
 
 ### 4. Performance & L&D
 <img width="1653" height="911" alt="Performance and L&D Dashboard" src="https://github.com/user-attachments/assets/794ecb77-0869-42dc-93b4-3a2da0b37ba6" />
 
-- **[Add takeaway 1]:** e.g., Compared rating distributions against completed training programs.
-- **[Add takeaway 2]:** e.g., Flagged skill gaps where L&D enrollment lagged.
+- **Performance Ratings:** Compared evaluation distributions alongside training program participation.
+- **Learning Impact:** Identified completion rates and skill gaps across departments to guide L&D efforts.
 - **Download:** [`Performance%20%26%20L%26D.twbx`](Performance%20%26%20L%26D.twbx) · [Back to table](#dashboards-included)
 
 ### 5. Talent Acquisition
 <img width="1650" height="905" alt="Talent Acquisition Dashboard" src="https://github.com/user-attachments/assets/9fb7bc18-f425-4daf-8706-ed4d44c060fc" />
 
-- **[Add takeaway 1]:** e.g., Pinpointed stage-to-stage drop-offs in the hiring funnel.
-- **[Add takeaway 2]:** e.g., Tracked time-to-hire and source quality across open roles.
+- **Hiring Funnel:** Pinpointed stage-to-stage conversion rates and bottlenecks in the candidate pipeline.
+- **Recruitment KPIs:** Tracked hiring progress and pipeline efficiency across open roles.
 - **Download:** [`Talent Acquisition.twbx`](Talent%20Acquisition.twbx) · [Back to table](#dashboards-included)
 
 ### 6. Workforce
 <img width="1651" height="905" alt="Workforce Dashboard" src="https://github.com/user-attachments/assets/b97a0b6f-c6c5-4232-ad93-e26a575c1f8d" />
 
-- **[Add takeaway 1]:** e.g., Summarized total headcount concentration by location and designation.
-- **[Add takeaway 2]:** e.g., Highlighted demographic and tenure balance across hubs.
+- **Headcount Concentration:** Summarized workforce distribution across departments, locations, and designations.
+- **Demographics:** Provided a clear overview of organizational composition and balance across hubs.
 - **Download:** [`workforce.twbx`](workforce.twbx) · [Back to table](#dashboards-included)
 
 ## How to Open the Workbooks

@@ -36,6 +36,8 @@ e.g., Identified compensation spread and headcount concentration across departme
 
 * **[Add 1–2 bullets on Attendance/Performance/Hiring]:**
 
+<img width="1647" height="898" alt="image" src="https://github.com/user-attachments/assets/6ae09163-97d5-49d8-9ab3-c4178ebd41e4" />
+
 e.g., Surfaced monthly attendance patterns, training participation, and recruitment bottlenecks.
 
 ## How to Open the Workbooks

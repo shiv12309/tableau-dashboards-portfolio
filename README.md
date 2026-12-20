@@ -40,6 +40,18 @@ e.g., Identified compensation spread and headcount concentration across departme
 
 e.g., Surfaced monthly attendance patterns, training participation, and recruitment bottlenecks.
 
+* **[Add 1-2 Bullet points on Performance and L&D]:**
+
+  <img width="1653" height="911" alt="image" src="https://github.com/user-attachments/assets/794ecb77-0869-42dc-93b4-3a2da0b37ba6" />
+
+* **[Add 1-2 Bullet Points on Talent Acquisition]:**
+
+<img width="1650" height="905" alt="image" src="https://github.com/user-attachments/assets/9fb7bc18-f425-4daf-8706-ed4d44c060fc" />
+
+* **[Add 1-2 Bullet Points on Workforce]:**
+
+  <img width="1651" height="905" alt="image" src="https://github.com/user-attachments/assets/b97a0b6f-c6c5-4232-ad93-e26a575c1f8d" />
+
 ## How to Open the Workbooks
 
 1. Click any `.twbx` file in the table above (or in the repository file list) and select **Download** / **View raw** to save it locally.
